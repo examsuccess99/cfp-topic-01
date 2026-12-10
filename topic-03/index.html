@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFP Topic 03 | Read the loan before you sign</title>
+<style>
+:root{color-scheme:light;--ink:#102b2c;--muted:#416064;--teal:#00685d;--line:#ccdcd8;--paper:#fff;--wash:#eff6f3;--gold:#f6cb81}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--wash);font:1rem/1.6 system-ui,sans-serif}button,select{font:inherit}button,select,summary{cursor:pointer}button,select{min-height:44px}button{border:1px solid var(--line);border-radius:.65rem;background:white;color:var(--ink);padding:.55rem .85rem}button:hover,button[aria-current=step]{background:#d6ede5}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:700}button.primary:hover{background:#004d45}a{color:#005b52} :focus-visible{outline:3px solid #9a4b06;outline-offset:3px}
+.skip{position:absolute;top:-10rem;left:1rem;background:white;padding:.5rem}.skip:focus{top:.5rem;z-index:2}
+header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{max-width:1100px;margin:auto}.brand{letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#bdebe0;text-transform:uppercase}.hero{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2rem,5vw,4rem);max-width:21ch;margin:.5rem 0 .8rem}h2{font-size:clamp(1.8rem,4vw,2.65rem);margin-bottom:.75rem}h3{line-height:1.3}.hero p{margin:0;color:#d7ece9}.time{color:var(--gold);font-weight:750;white-space:nowrap}
+.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.3rem;padding:1.3rem 1rem 2rem}.track{background:white;padding:1rem;border:1px solid var(--line);border-radius:1rem;align-self:start}.track strong{display:block}progress{width:100%;accent-color:var(--teal)}nav{display:grid;gap:.35rem;margin-top:.8rem}nav button{text-align:left;font-size:.92rem}nav small{display:block;color:var(--muted)}main{min-width:0}.panel{padding:clamp(1rem,3vw,2.25rem);background:white;border:1px solid var(--line);border-radius:1rem}.kicker{color:var(--teal);font-weight:800;font-size:.88rem}.case{border-left:4px solid var(--teal);background:var(--wash);padding:1rem;margin:1rem 0}.case p:last-child{margin-bottom:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem;margin:1rem 0}.cards div{border:1px solid var(--line);padding:.8rem;border-radius:.65rem}.cards strong{display:block;margin-bottom:.2rem}details{border-top:1px solid var(--line);padding:.65rem 0}summary{font-weight:750;padding:.28rem 0}details p{margin:.55rem 0}.activity{margin:1.2rem 0 0;padding:1rem;background:#f6f9f8;border:1px solid var(--line);border-radius:.8rem}fieldset{margin:.9rem 0 0;padding:0;border:0;min-width:0}legend{font-weight:750;margin-bottom:.45rem}.choices{display:grid;gap:.45rem}.choices button{text-align:left}.choices button[aria-pressed=true]{border:2px solid var(--teal);padding:calc(.55rem - 1px) calc(.85rem - 1px);background:#d6ede5}.feedback{margin:.55rem 0 0;font-weight:550}.feedback:empty{display:none}.footer{display:flex;justify-content:space-between;gap:.5rem;margin-top:1rem;flex-wrap:wrap}.sources{margin-top:1rem;color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}.practice{color:var(--muted);font-size:.93rem}.note{background:#fff6e5;padding:.8rem;border-radius:.5rem}.note p:last-child{margin-bottom:0}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:.75rem}.track nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lesson">Skip to lesson</a>
+<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>Read the loan before you sign</h1><p>Topic 03 · Credit and Debt</p></div><div class="time">45 min · Self-paced</div></div></header>
+<div class="wrap layout">
+<aside class="track"><strong id="progress-label">Lesson progress</strong><progress id="progress" aria-labelledby="progress-label"></progress><div id="count" aria-live="polite"></div><nav id="nav" aria-label="Lesson sections"></nav></aside>
+<main id="lesson" tabindex="-1"><div id="panel" class="panel"></div><div class="footer"><button id="back">Previous</button><button class="primary" id="next">Continue</button></div>
+<details class="sources"><summary>Learning objectives and references</summary><p>FP Canada Institute, <cite>FP-BoK Topic 03 · Credit and Debt</cite>, version 2.1.0 (November 2023).</p><ul><li>Credit types and terms (§3.1–3.3)</li><li>Choose the facility (§3.4–3.6)</li><li>Approval and repayment (§3.7–3.8)</li><li>Delinquency and insolvency (§3.9–3.10)</li></ul><p><a target="_blank" rel="noopener" href="https://www.canada.ca/en/financial-consumer-agency/services/rights-responsibilities/rights-mortgages/financial-difficulties.html">FCAC mortgage guidance</a></p></details>
+<noscript><p>Turn on JavaScript to work through the lesson and receive answer feedback.</p></noscript>
+</main></div>
+<script>
+const sections = [
+  {
+    "name": "Start here",
+    "minutes": 3,
+    "title": "Read the loan before you sign",
+    "body": "<div class=\"case\"><p>Alex sees three prices for the same car: sticker price, monthly payment and total amount paid. Treat the payment like the price on a menu: check what it includes before comparing offers.</p></div><h3>What you’ll practise</h3><ul><li>Credit types and terms (§3.1–3.3)</li><li>Choose the facility (§3.4–3.6)</li><li>Approval and repayment (§3.7–3.8)</li><li>Delinquency and insolvency (§3.9–3.10)</li></ul><p class=\"practice\">Work through each case before opening its debrief. For a calculation, write your setup and units. For a recommendation, write your decision, why it fits and one fact that could change it. Then answer the practice question and review its feedback.</p>",
+    "questions": []
+  },
+  {
+    "name": "Credit types and terms",
+    "minutes": 9,
+    "title": "Credit types and terms",
+    "body": "<p class=\"practice\">FP-BoK §3.1–3.3 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Alex must fund a one-time purchase and occasional seasonal shortfalls. Sort each need before picking credit.</p></div><h3>What to look for</h3><p>Instalment credit repays a defined advance on a schedule. Revolving credit lets a borrower draw, repay and redraw within a limit. Secured credit gives the lender recourse to specified collateral. Fixed and variable describe the rate. Open and closed describe prepayment flexibility. Compare term, amortization, payment frequency, rate, fees, minimum payments and total borrowing cost.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>For a $10,000 interest-only balance at 8%, a one-year simple illustration is $800 interest before fees. A lower monthly instalment obtained by stretching amortization can raise total interest. Compare on the same balance, timeframe and payment assumptions.</p></details>",
+    "questions": [
+      [
+        "Which feature matters most if a bonus will repay a mortgage early?",
+        0,
+        [
+          [
+            "Prepayment privileges and penalties",
+            "Read the contract’s rules for extra payments and discharge."
+          ],
+          [
+            "The mortgage is secured",
+            "Collateral does not determine prepayment flexibility."
+          ],
+          [
+            "The loan has monthly payments",
+            "Payment frequency alone tells you little about penalties."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Choose the facility",
+    "minutes": 10,
+    "title": "Choose the facility",
+    "body": "<p class=\"practice\">FP-BoK §3.4–3.6 · Budget 5 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Alex is selling a house, buying another before closing and helping a business fund inventory. Decide which borrowing need ends on a specific date.</p></div><h3>What to look for</h3><p>A bridge loan can cover a closing-date gap against expected sale proceeds. Construction mortgages advance funds as milestones are met. A reverse mortgage can release equity, with accumulating interest and less estate equity. Compare student and employer loans, RRSP loans, leases, overdrafts and payday loans using cost, cash flow and exit terms. Business operating lines can support seasonal working capital, while a term loan can match equipment life.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>A $600,000 purchase with $90,000 down needs $510,000 before any financed premium. LTV = $510,000 ÷ $600,000 = 85%. If the exercise gives a 2.8% premium, it is $14,280. Default insurance protects the lender. HELOCs can carry lower rates than unsecured borrowing, with the home at risk. Review card grace periods, especially cash advances.</p></details>",
+    "questions": [
+      [
+        "What best matches the gap between two firm home closings?",
+        1,
+        [
+          [
+            "A reverse mortgage",
+            "This is an equity-release product with different cost and timing."
+          ],
+          [
+            "A bridge loan",
+            "It covers a defined short-term timing gap with an identifiable repayment source."
+          ],
+          [
+            "A payday loan",
+            "Its high cost and short repayment structure suit neither the amount nor the home-closing need."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Approval and repayment",
+    "minutes": 9,
+    "title": "Approval and repayment",
+    "body": "<p class=\"practice\">FP-BoK §3.7–3.8 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Gross monthly income is $8,000. Qualifying housing costs are $2,400, and other contractual debt payments are $640. Calculate both debt service ratios.</p></div><h3>What to look for</h3><p>GDS compares qualifying housing costs to gross income. TDS adds other qualifying debt payments. Verify which costs and qualifying mortgage rate the exercise specifies. Credit reports and scores help assess payment history and credit use. Capacity, character, capital, collateral and conditions provide a wider assessment.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>GDS = $2,400 ÷ $8,000 = 30%. TDS = $3,040 ÷ $8,000 = 38%. To reduce borrowing cost, pay required minimums and target the highest effective rate with extra cash, if penalties and terms permit. A consolidation loan saves interest only if its rate, fees and repayment behaviour support it. When breaking a mortgage, compare quantified interest savings with penalties, fees and lost features.</p></details>",
+    "questions": [
+      [
+        "Which figure is the TDS?",
+        2,
+        [
+          [
+            "30%",
+            "This is GDS."
+          ],
+          [
+            "8%",
+            "This represents the other debt payments alone as a share of income."
+          ],
+          [
+            "38%",
+            "TDS includes housing and other qualifying debt."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Delinquency and insolvency",
+    "minutes": 9,
+    "title": "Delinquency and insolvency",
+    "body": "<p class=\"practice\">FP-BoK §3.9–3.10 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Alex is missing payments and using one card to pay another. What would you do before recommending a new loan?</p></div><h3>What to look for</h3><p>Delinquency can trigger charges, collections, loss of collateral and credit reporting. Identify payment priority, confirm obligations, contact lenders early and rebuild the cash-flow forecast. A Licensed Insolvency Trustee is the professional who administers consumer proposals and bankruptcies. A proposal offers terms to eligible creditors, while bankruptcy has different asset, income and discharge consequences.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Compare a workable repayment plan, negotiated arrangements, a consumer proposal and bankruptcy using affordability, creditor treatment, assets at risk and long-run implications. For a secured home loan, clarify the lender’s rights and the relevant provincial process.</p></details>",
+    "questions": [
+      [
+        "Who can administer a consumer proposal?",
+        0,
+        [
+          [
+            "Licensed Insolvency Trustee",
+            "The trustee evaluates the file and administers the federal process."
+          ],
+          [
+            "Credit bureau",
+            "It reports credit information."
+          ],
+          [
+            "Mortgage insurer",
+            "It covers eligible lender losses under its contract."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Final self-check",
+    "minutes": 5,
+    "title": "Three quick decisions",
+    "body": "<p>Answer from memory first. Explain each choice in one sentence, then use the feedback to review the reasoning.</p>",
+    "questions": [
+      [
+        "A $400,000 loan against a $500,000 property has what LTV?",
+        1,
+        [
+          [
+            "20%",
+            "That is equity as a share of value before costs."
+          ],
+          [
+            "80%",
+            "Divide the loan by property value."
+          ],
+          [
+            "125%",
+            "This reverses the ratio."
+          ]
+        ]
+      ],
+      [
+        "What should a new consolidation analysis include?",
+        2,
+        [
+          [
+            "Monthly payment alone",
+            "A smaller payment may extend interest costs."
+          ],
+          [
+            "Original card limits only",
+            "Limits do not measure the proposed cost."
+          ],
+          [
+            "Rate, fees, repayment term and likelihood of running balances back up",
+            "All affect the benefit."
+          ]
+        ]
+      ],
+      [
+        "What makes an open mortgage attractive?",
+        0,
+        [
+          [
+            "Expected early repayment",
+            "Prepayment flexibility may justify a higher rate."
+          ],
+          [
+            "A desire for the lowest advertised rate",
+            "Compare the cost of the flexibility with plausible use."
+          ],
+          [
+            "A guarantee of no closing costs",
+            "Open status describes prepayment terms."
+          ]
+        ]
+      ]
+    ]
+  }
+];
+
+// Block clipboard actions within the lesson, including when it is embedded.
+for (const action of ["copy", "cut", "paste"]) {
+  document.addEventListener(action, event => event.preventDefault(), { capture: true });
+}
+
+const panel = document.querySelector("#panel");
+const navigation = document.querySelector("#nav");
+const back = document.querySelector("#back");
+const next = document.querySelector("#next");
+const progress = document.querySelector("#progress");
+const count = document.querySelector("#count");
+const answers = sections.map(() => new Map());
+const completed = new Set();
+let current = 0;
+let finished = false;
+
+function updateProgress() {
+  progress.max = sections.length;
+  progress.value = completed.size;
+  count.textContent = completed.size + " of " + sections.length + " sections complete";
+  Array.from(navigation.children).forEach((button, index) => {
+    button.toggleAttribute("data-complete", completed.has(index));
+    if (index === current && !finished) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+    button.querySelector("small").textContent = sections[index].minutes + " min" + (completed.has(index) ? " · Complete" : "");
+  });
+}
+
+function makeQuestion(question, questionIndex, sectionIndex) {
+  const [prompt, correct, options] = question;
+  const fieldset = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = prompt;
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  const feedback = document.createElement("p");
+  feedback.className = "feedback";
+  feedback.setAttribute("role", "status");
+  const buttons = options.map(([label], optionIndex) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      answers[sectionIndex].set(questionIndex, optionIndex);
+      showAnswer(optionIndex);
+    });
+    choices.append(button);
+    return button;
+  });
+  function showAnswer(optionIndex) {
+    buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
+    feedback.textContent = (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+  }
+  fieldset.append(legend, choices, feedback);
+  const recorded = answers[sectionIndex].get(questionIndex);
+  if (recorded !== undefined) showAnswer(recorded);
+  return fieldset;
+}
+
+function showSection(index, moveFocus = true) {
+  current = index;
+  finished = false;
+  const section = sections[index];
+  panel.innerHTML = '<p class="kicker"></p><h2 tabindex="-1"></h2>' + section.body;
+  panel.querySelector(".kicker").textContent = section.name + " · " + section.minutes + " min";
+  panel.querySelector("h2").textContent = section.title;
+  const activity = document.createElement("div");
+  activity.className = "activity";
+  const title = document.createElement("h3");
+  title.textContent = index === sections.length - 1 ? "Check your understanding" : "Your call";
+  activity.append(title, ...section.questions.map((question, number) => makeQuestion(question, number, index)));
+  if (section.questions.length) panel.append(activity);
+  back.disabled = current === 0;
+  next.textContent = current === sections.length - 1 ? "View summary" : "Complete and continue";
+  updateProgress();
+  if (moveFocus) panel.querySelector("h2").focus();
+}
+
+function showSummary() {
+  finished = true;
+  const last = sections.length - 1;
+  const correct = sections[last].questions.filter((question, index) => answers[last].get(index) === question[1]).length;
+  panel.innerHTML = '<p class="kicker">Lesson summary</p><h2 tabindex="-1"></h2><p id="score"></p><div class="case"><strong>Bottom line</strong><p>Revisit any answer you had to change. Try explaining the underlying rule using a different client example.</p></div><p id="summary-next"></p>';
+  panel.querySelector("h2").textContent = completed.size === sections.length ? "Topic 03 complete" : "Review your progress";
+  panel.querySelector("#score").textContent = "Final self-check: " + correct + " of 3 correct, " + answers[last].size + " answered.";
+  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "To go to the next topic, click complete & continue." : "Choose an unfinished section from the lesson menu to complete it.";
+  next.textContent = "Review self-check";
+  updateProgress();
+  panel.querySelector("h2").focus();
+}
+
+sections.forEach((section, index) => {
+  const button = document.createElement("button");
+  button.textContent = section.name;
+  button.append(document.createElement("small"));
+  button.addEventListener("click", () => showSection(index));
+  navigation.append(button);
+});
+back.addEventListener("click", () => showSection(finished ? current : current - 1));
+next.addEventListener("click", () => {
+  if (finished) return showSection(current);
+  completed.add(current);
+  if (current === sections.length - 1) showSummary();
+  else showSection(current + 1);
+});
+showSection(0, false);
+</script>
+</body>
+</html>

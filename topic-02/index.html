@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFP Topic 02 | Where did the money go?</title>
+<style>
+:root{color-scheme:light;--ink:#102b2c;--muted:#416064;--teal:#00685d;--line:#ccdcd8;--paper:#fff;--wash:#eff6f3;--gold:#f6cb81}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--wash);font:1rem/1.6 system-ui,sans-serif}button,select{font:inherit}button,select,summary{cursor:pointer}button,select{min-height:44px}button{border:1px solid var(--line);border-radius:.65rem;background:white;color:var(--ink);padding:.55rem .85rem}button:hover,button[aria-current=step]{background:#d6ede5}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:700}button.primary:hover{background:#004d45}a{color:#005b52} :focus-visible{outline:3px solid #9a4b06;outline-offset:3px}
+.skip{position:absolute;top:-10rem;left:1rem;background:white;padding:.5rem}.skip:focus{top:.5rem;z-index:2}
+header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{max-width:1100px;margin:auto}.brand{letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#bdebe0;text-transform:uppercase}.hero{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2rem,5vw,4rem);max-width:21ch;margin:.5rem 0 .8rem}h2{font-size:clamp(1.8rem,4vw,2.65rem);margin-bottom:.75rem}h3{line-height:1.3}.hero p{margin:0;color:#d7ece9}.time{color:var(--gold);font-weight:750;white-space:nowrap}
+.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.3rem;padding:1.3rem 1rem 2rem}.track{background:white;padding:1rem;border:1px solid var(--line);border-radius:1rem;align-self:start}.track strong{display:block}progress{width:100%;accent-color:var(--teal)}nav{display:grid;gap:.35rem;margin-top:.8rem}nav button{text-align:left;font-size:.92rem}nav small{display:block;color:var(--muted)}main{min-width:0}.panel{padding:clamp(1rem,3vw,2.25rem);background:white;border:1px solid var(--line);border-radius:1rem}.kicker{color:var(--teal);font-weight:800;font-size:.88rem}.case{border-left:4px solid var(--teal);background:var(--wash);padding:1rem;margin:1rem 0}.case p:last-child{margin-bottom:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem;margin:1rem 0}.cards div{border:1px solid var(--line);padding:.8rem;border-radius:.65rem}.cards strong{display:block;margin-bottom:.2rem}details{border-top:1px solid var(--line);padding:.65rem 0}summary{font-weight:750;padding:.28rem 0}details p{margin:.55rem 0}.activity{margin:1.2rem 0 0;padding:1rem;background:#f6f9f8;border:1px solid var(--line);border-radius:.8rem}fieldset{margin:.9rem 0 0;padding:0;border:0;min-width:0}legend{font-weight:750;margin-bottom:.45rem}.choices{display:grid;gap:.45rem}.choices button{text-align:left}.choices button[aria-pressed=true]{border:2px solid var(--teal);padding:calc(.55rem - 1px) calc(.85rem - 1px);background:#d6ede5}.feedback{margin:.55rem 0 0;font-weight:550}.feedback:empty{display:none}.footer{display:flex;justify-content:space-between;gap:.5rem;margin-top:1rem;flex-wrap:wrap}.sources{margin-top:1rem;color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}.practice{color:var(--muted);font-size:.93rem}.note{background:#fff6e5;padding:.8rem;border-radius:.5rem}.note p:last-child{margin-bottom:0}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:.75rem}.track nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lesson">Skip to lesson</a>
+<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>Where did the money go?</h1><p>Topic 02 · Financial Analysis</p></div><div class="time">45 min · Self-paced</div></div></header>
+<div class="wrap layout">
+<aside class="track"><strong id="progress-label">Lesson progress</strong><progress id="progress" aria-labelledby="progress-label"></progress><div id="count" aria-live="polite"></div><nav id="nav" aria-label="Lesson sections"></nav></aside>
+<main id="lesson" tabindex="-1"><div id="panel" class="panel"></div><div class="footer"><button id="back">Previous</button><button class="primary" id="next">Continue</button></div>
+<details class="sources"><summary>Learning objectives and references</summary><p>FP Canada Institute, <cite>FP-BoK Topic 02 · Financial Analysis</cite>, version 2.1.0 (November 2023).</p><ul><li>Time value of money (§2.1)</li><li>Personal financial statements (§2.2)</li><li>Business financial statements (§2.3)</li></ul></details>
+<noscript><p>Turn on JavaScript to work through the lesson and receive answer feedback.</p></noscript>
+</main></div>
+<script>
+const sections = [
+  {
+    "name": "Start here",
+    "minutes": 3,
+    "title": "Where did the money go?",
+    "body": "<div class=\"case\"><p>Nadia gets a raise and still ends each month at zero. Think of a photo and a video: a net worth statement freezes one moment, while cash flow shows what moved over time. Nadia needs both.</p></div><h3>What you’ll practise</h3><ul><li>Time value of money (§2.1)</li><li>Personal financial statements (§2.2)</li><li>Business financial statements (§2.3)</li></ul><p class=\"practice\">Work through each case before opening its debrief. For a calculation, write your setup and units. For a recommendation, write your decision, why it fits and one fact that could change it. Then answer the practice question and review its feedback.</p>",
+    "questions": []
+  },
+  {
+    "name": "Time value of money",
+    "minutes": 12,
+    "title": "Time value of money",
+    "body": "<p class=\"practice\">FP-BoK §2.1 · Budget 7 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Nadia needs $20,000 in three years. At 5% compounded annually, how much would she set aside now? Estimate before working it out.</p></div><h3>What to look for</h3><p>Future value compounds today’s dollars forward: FV = PV × (1 + i)^n. Present value discounts future dollars: PV = FV ÷ (1 + i)^n. Match the rate to the payment period. For a 6% nominal rate compounded monthly, i is 0.5% and the effective annual rate is (1.005)^12 − 1. Convert rates consistently when compounding and payment frequencies differ. An ordinary annuity pays at period-end. An annuity due pays at period-start and each deposit compounds one extra period.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Draw a three-period timeline. Nadia needs $20,000 ÷ 1.05³ = $17,276.75 today. For an annuity calculator, check END versus BGN, decimal precision, periods and the opposite signs of money paid and received. A real rate removes inflation: divide 1 + nominal return by 1 + inflation, then subtract 1.</p></details>",
+    "questions": [
+      [
+        "At 5%, which amount is closest to today's required deposit?",
+        2,
+        [
+          [
+            "$20,000",
+            "This is the future target."
+          ],
+          [
+            "$23,153",
+            "That compounds the target forward."
+          ],
+          [
+            "$17,277",
+            "Correct. Discount $20,000 over three periods."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Personal financial statements",
+    "minutes": 13,
+    "title": "Personal financial statements",
+    "body": "<p class=\"practice\">FP-BoK §2.2 · Budget 8 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Nadia owns $25,000 of cash and investments and a $400,000 home. She owes $280,000 on the mortgage and $10,000 on a line of credit. Take-home pay is $5,000 monthly and spending, including debt payments, is $4,500.</p></div><h3>What to look for</h3><p>Record assets at an appropriate current value and liabilities as balances owed on the same date. Net worth = assets − liabilities. Cash flow records money received and spent over an interval. Separate recurring costs, discretionary spending, irregular expenses and transfers. Define the denominator when reporting a savings rate. The emergency reserve calculation uses accessible cash and essential outflows.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Assets $425,000 less liabilities $290,000 gives $135,000 of net worth. Monthly surplus is $500. If saved, that is 10% of take-home pay. If $9,000 is available and essential expenses are $3,000 monthly, the reserve lasts three months. An appreciated home can raise net worth while monthly spending still exceeds income.</p></details>",
+    "questions": [
+      [
+        "Nadia’s home rises $20,000 in value. What changes immediately?",
+        0,
+        [
+          [
+            "Net worth rises $20,000",
+            "The home revaluation affects the balance sheet."
+          ],
+          [
+            "Monthly cash flow rises $20,000",
+            "There is no cash receipt from the revaluation."
+          ],
+          [
+            "Mortgage balance falls $20,000",
+            "Home appreciation does not reduce the debt balance."
+          ]
+        ]
+      ],
+      [
+        "What happens if monthly essential expenses rise to $3,600?",
+        1,
+        [
+          [
+            "The reserve still lasts three months",
+            "That used the old spending rate."
+          ],
+          [
+            "The $9,000 reserve lasts 2.5 months",
+            "Divide available cash by essential monthly spending."
+          ],
+          [
+            "The reserve lasts five months",
+            "A higher spending rate shortens the reserve."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Business financial statements",
+    "minutes": 12,
+    "title": "Business financial statements",
+    "body": "<p class=\"practice\">FP-BoK §2.3 · Budget 7 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Nadia’s side business made $30,000 in sales, including $12,000 still unpaid by customers. She reports a profit but struggles to make payroll.</p></div><h3>What to look for</h3><p>A balance sheet shows assets, liabilities and equity. The income statement shows revenue and expenses over a period. A cash flow statement reconciles cash from operating, investing and financing activities. Use liquidity, leverage and profitability measures together. Compare periods and industry norms, and investigate accounting choices behind unusual changes.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>If current assets are $24,000 and current liabilities are $12,000, current ratio is 2.0. If half those assets are slow receivables, apparent liquidity may exceed practical access to cash. Compare working capital, collections, debt and profit before relying on the business to fund Nadia’s household.</p></details>",
+    "questions": [
+      [
+        "What best explains profit alongside a payroll squeeze?",
+        2,
+        [
+          [
+            "The balance sheet must be wrong",
+            "Profit and immediate cash can diverge in an accurate set of statements."
+          ],
+          [
+            "Payroll is an investing cash flow",
+            "Payroll ordinarily belongs to operating cash flow."
+          ],
+          [
+            "Revenue recognized before the cash is collected",
+            "The unpaid invoice can raise profit while no cash comes in."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Final self-check",
+    "minutes": 5,
+    "title": "Three quick decisions",
+    "body": "<p>Answer from memory first. Explain each choice in one sentence, then use the feedback to review the reasoning.</p>",
+    "questions": [
+      [
+        "What is net worth with $90,000 of assets and $24,000 of debt?",
+        0,
+        [
+          [
+            "$66,000",
+            "Subtract liabilities from assets."
+          ],
+          [
+            "$114,000",
+            "Adding debt overstates equity."
+          ],
+          [
+            "$24,000",
+            "That is debt alone."
+          ]
+        ]
+      ],
+      [
+        "Which payment schedule gives a higher future value for the same deposits and positive rate?",
+        1,
+        [
+          [
+            "End of each period",
+            "Those deposits have less time to compound."
+          ],
+          [
+            "Beginning of each period",
+            "Every deposit earns one additional period of growth."
+          ],
+          [
+            "Both are equal",
+            "Timing affects compound growth."
+          ]
+        ]
+      ],
+      [
+        "What best tests whether an emergency reserve is usable?",
+        2,
+        [
+          [
+            "House value divided by net worth",
+            "This is an ownership mix, not cash availability."
+          ],
+          [
+            "Annual revenue divided by mortgage balance",
+            "This does not measure accessible reserves."
+          ],
+          [
+            "Accessible cash divided by essential monthly outflows",
+            "This estimates the time the reserve can cover."
+          ]
+        ]
+      ]
+    ]
+  }
+];
+
+// Block clipboard actions within the lesson, including when it is embedded.
+for (const action of ["copy", "cut", "paste"]) {
+  document.addEventListener(action, event => event.preventDefault(), { capture: true });
+}
+
+const panel = document.querySelector("#panel");
+const navigation = document.querySelector("#nav");
+const back = document.querySelector("#back");
+const next = document.querySelector("#next");
+const progress = document.querySelector("#progress");
+const count = document.querySelector("#count");
+const answers = sections.map(() => new Map());
+const completed = new Set();
+let current = 0;
+let finished = false;
+
+function updateProgress() {
+  progress.max = sections.length;
+  progress.value = completed.size;
+  count.textContent = completed.size + " of " + sections.length + " sections complete";
+  Array.from(navigation.children).forEach((button, index) => {
+    button.toggleAttribute("data-complete", completed.has(index));
+    if (index === current && !finished) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+    button.querySelector("small").textContent = sections[index].minutes + " min" + (completed.has(index) ? " · Complete" : "");
+  });
+}
+
+function makeQuestion(question, questionIndex, sectionIndex) {
+  const [prompt, correct, options] = question;
+  const fieldset = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = prompt;
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  const feedback = document.createElement("p");
+  feedback.className = "feedback";
+  feedback.setAttribute("role", "status");
+  const buttons = options.map(([label], optionIndex) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      answers[sectionIndex].set(questionIndex, optionIndex);
+      showAnswer(optionIndex);
+    });
+    choices.append(button);
+    return button;
+  });
+  function showAnswer(optionIndex) {
+    buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
+    feedback.textContent = (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+  }
+  fieldset.append(legend, choices, feedback);
+  const recorded = answers[sectionIndex].get(questionIndex);
+  if (recorded !== undefined) showAnswer(recorded);
+  return fieldset;
+}
+
+function showSection(index, moveFocus = true) {
+  current = index;
+  finished = false;
+  const section = sections[index];
+  panel.innerHTML = '<p class="kicker"></p><h2 tabindex="-1"></h2>' + section.body;
+  panel.querySelector(".kicker").textContent = section.name + " · " + section.minutes + " min";
+  panel.querySelector("h2").textContent = section.title;
+  const activity = document.createElement("div");
+  activity.className = "activity";
+  const title = document.createElement("h3");
+  title.textContent = index === sections.length - 1 ? "Check your understanding" : "Your call";
+  activity.append(title, ...section.questions.map((question, number) => makeQuestion(question, number, index)));
+  if (section.questions.length) panel.append(activity);
+  back.disabled = current === 0;
+  next.textContent = current === sections.length - 1 ? "View summary" : "Complete and continue";
+  updateProgress();
+  if (moveFocus) panel.querySelector("h2").focus();
+}
+
+function showSummary() {
+  finished = true;
+  const last = sections.length - 1;
+  const correct = sections[last].questions.filter((question, index) => answers[last].get(index) === question[1]).length;
+  panel.innerHTML = '<p class="kicker">Lesson summary</p><h2 tabindex="-1"></h2><p id="score"></p><div class="case"><strong>Bottom line</strong><p>Revisit any answer you had to change. Try explaining the underlying rule using a different client example.</p></div><p id="summary-next"></p>';
+  panel.querySelector("h2").textContent = completed.size === sections.length ? "Topic 02 complete" : "Review your progress";
+  panel.querySelector("#score").textContent = "Final self-check: " + correct + " of 3 correct, " + answers[last].size + " answered.";
+  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "To go to the next topic, click complete & continue." : "Choose an unfinished section from the lesson menu to complete it.";
+  next.textContent = "Review self-check";
+  updateProgress();
+  panel.querySelector("h2").focus();
+}
+
+sections.forEach((section, index) => {
+  const button = document.createElement("button");
+  button.textContent = section.name;
+  button.append(document.createElement("small"));
+  button.addEventListener("click", () => showSection(index));
+  navigation.append(button);
+});
+back.addEventListener("click", () => showSection(finished ? current : current - 1));
+next.addEventListener("click", () => {
+  if (finished) return showSection(current);
+  completed.add(current);
+  if (current === sections.length - 1) showSummary();
+  else showSection(current + 1);
+});
+showSection(0, false);
+</script>
+</body>
+</html>

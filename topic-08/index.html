@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFP Topic 08 | Build a portfolio the client can hold</title>
+<style>
+:root{color-scheme:light;--ink:#102b2c;--muted:#416064;--teal:#00685d;--line:#ccdcd8;--paper:#fff;--wash:#eff6f3;--gold:#f6cb81}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--wash);font:1rem/1.6 system-ui,sans-serif}button,select{font:inherit}button,select,summary{cursor:pointer}button,select{min-height:44px}button{border:1px solid var(--line);border-radius:.65rem;background:white;color:var(--ink);padding:.55rem .85rem}button:hover,button[aria-current=step]{background:#d6ede5}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:700}button.primary:hover{background:#004d45}a{color:#005b52} :focus-visible{outline:3px solid #9a4b06;outline-offset:3px}
+.skip{position:absolute;top:-10rem;left:1rem;background:white;padding:.5rem}.skip:focus{top:.5rem;z-index:2}
+header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{max-width:1100px;margin:auto}.brand{letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#bdebe0;text-transform:uppercase}.hero{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2rem,5vw,4rem);max-width:21ch;margin:.5rem 0 .8rem}h2{font-size:clamp(1.8rem,4vw,2.65rem);margin-bottom:.75rem}h3{line-height:1.3}.hero p{margin:0;color:#d7ece9}.time{color:var(--gold);font-weight:750;white-space:nowrap}
+.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.3rem;padding:1.3rem 1rem 2rem}.track{background:white;padding:1rem;border:1px solid var(--line);border-radius:1rem;align-self:start}.track strong{display:block}progress{width:100%;accent-color:var(--teal)}nav{display:grid;gap:.35rem;margin-top:.8rem}nav button{text-align:left;font-size:.92rem}nav small{display:block;color:var(--muted)}main{min-width:0}.panel{padding:clamp(1rem,3vw,2.25rem);background:white;border:1px solid var(--line);border-radius:1rem}.kicker{color:var(--teal);font-weight:800;font-size:.88rem}.case{border-left:4px solid var(--teal);background:var(--wash);padding:1rem;margin:1rem 0}.case p:last-child{margin-bottom:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem;margin:1rem 0}.cards div{border:1px solid var(--line);padding:.8rem;border-radius:.65rem}.cards strong{display:block;margin-bottom:.2rem}details{border-top:1px solid var(--line);padding:.65rem 0}summary{font-weight:750;padding:.28rem 0}details p{margin:.55rem 0}.activity{margin:1.2rem 0 0;padding:1rem;background:#f6f9f8;border:1px solid var(--line);border-radius:.8rem}fieldset{margin:.9rem 0 0;padding:0;border:0;min-width:0}legend{font-weight:750;margin-bottom:.45rem}.choices{display:grid;gap:.45rem}.choices button{text-align:left}.choices button[aria-pressed=true]{border:2px solid var(--teal);padding:calc(.55rem - 1px) calc(.85rem - 1px);background:#d6ede5}.feedback{margin:.55rem 0 0;font-weight:550}.feedback:empty{display:none}.footer{display:flex;justify-content:space-between;gap:.5rem;margin-top:1rem;flex-wrap:wrap}.sources{margin-top:1rem;color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}.practice{color:var(--muted);font-size:.93rem}.note{background:#fff6e5;padding:.8rem;border-radius:.5rem}.note p:last-child{margin-bottom:0}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:.75rem}.track nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lesson">Skip to lesson</a>
+<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>Build a portfolio the client can hold</h1><p>Topic 08 · Investments</p></div><div class="time">45 min · Self-paced</div></div></header>
+<div class="wrap layout">
+<aside class="track"><strong id="progress-label">Lesson progress</strong><progress id="progress" aria-labelledby="progress-label"></progress><div id="count" aria-live="polite"></div><nav id="nav" aria-label="Lesson sections"></nav></aside>
+<main id="lesson" tabindex="-1"><div id="panel" class="panel"></div><div class="footer"><button id="back">Previous</button><button class="primary" id="next">Continue</button></div>
+<details class="sources"><summary>Learning objectives and references</summary><p>FP Canada Institute, <cite>FP-BoK Topic 08 · Investments</cite>, version 2.1.0 (November 2023).</p><ul><li>Objectives, markets and constraints (§8.1–8.3)</li><li>Return, risk and asset classes (§8.4–8.5)</li><li>Allocation, products and styles (§8.6–8.8)</li><li>Accounts, orders and leverage (§8.9–8.11)</li></ul></details>
+<noscript><p>Turn on JavaScript to work through the lesson and receive answer feedback.</p></noscript>
+</main></div>
+<script>
+const sections = [
+  {
+    "name": "Start here",
+    "minutes": 3,
+    "title": "Build a portfolio the client can hold",
+    "body": "<div class=\"case\"><p>Drew wants the best investment for every goal. A toolbox makes more sense than a trophy case: a tool earns its place by fitting the job.</p></div><h3>What you’ll practise</h3><ul><li>Objectives, markets and constraints (§8.1–8.3)</li><li>Return, risk and asset classes (§8.4–8.5)</li><li>Allocation, products and styles (§8.6–8.8)</li><li>Accounts, orders and leverage (§8.9–8.11)</li></ul><p class=\"practice\">Work through each case before opening its debrief. For a calculation, write your setup and units. For a recommendation, write your decision, why it fits and one fact that could change it. Then answer the practice question and review its feedback.</p>",
+    "questions": []
+  },
+  {
+    "name": "Objectives, markets and constraints",
+    "minutes": 9,
+    "title": "Objectives, markets and constraints",
+    "body": "<p class=\"practice\">FP-BoK §8.1–8.3 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew needs $40,000 for tuition in 18 months and has a separate 25-year retirement goal. Give each goal an objective, horizon and liquidity requirement.</p></div><h3>What to look for</h3><p>Primary markets issue new securities. Secondary markets trade existing ones. An investment policy sets return and risk objectives plus constraints such as time horizon, liquidity, taxes, legal and unique circumstances. Risk tolerance is willingness to accept volatility. Risk capacity is the ability to bear a loss given resources and obligations. Socially responsible approaches can screen, engage or target impacts.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>A short essential expense can have low loss capacity even when the client enjoys taking investment risk. A written investment policy should connect each constraint with asset mix and review duties. An ESG or ethical preference is a client constraint to clarify and document.</p></details>",
+    "questions": [
+      [
+        "What should drive the tuition allocation most?",
+        2,
+        [
+          [
+            "Drew’s enthusiasm for high-growth shares",
+            "Willingness alone cannot replace capacity for loss."
+          ],
+          [
+            "The product that performed best last year",
+            "Past performance does not establish suitability."
+          ],
+          [
+            "The short horizon and need for liquidity",
+            "The money must be available when tuition is due."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Return, risk and asset classes",
+    "minutes": 10,
+    "title": "Return, risk and asset classes",
+    "body": "<p class=\"practice\">FP-BoK §8.4–8.5 · Budget 5 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew paid $100, sold at $106 and received $2 in cash income. Compute the holding-period return, then consider what it leaves out.</p></div><h3>What to look for</h3><p>Holding-period return = (ending price − beginning price + income) ÷ beginning price. Time-weighted return removes the influence of external cash flow timing on measured manager performance. Money-weighted return reflects that timing. Standard deviation measures total variability and beta measures market sensitivity. CAPM expected return = risk-free rate + beta × market risk premium. Sharpe compares excess return per unit of total risk.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Drew earned 8% before costs and taxes. Compare cash, fixed income, equities, real estate and alternatives for liquidity, risk and income. Rising yields generally reduce existing fixed-rate bond prices. Duration describes interest rate sensitivity. Common shares represent residual ownership. For valuation, dividend yield equals annual dividend divided by price and P/E equals price divided by earnings per share. Credit, concentration, currency and inflation can affect outcomes.</p></details>",
+    "questions": [
+      [
+        "With a 3% risk-free rate, 5% market premium and beta of 1.2, what is the CAPM expected return?",
+        0,
+        [
+          [
+            "9%",
+            "3% + 1.2 × 5% = 9%."
+          ],
+          [
+            "8%",
+            "That ignores the beta adjustment."
+          ],
+          [
+            "6%",
+            "That is the beta-adjusted premium alone."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Allocation, products and styles",
+    "minutes": 9,
+    "title": "Allocation, products and styles",
+    "body": "<p class=\"practice\">FP-BoK §8.6–8.8 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew’s $100,000 portfolio targets 60% equities and 40% bonds. It drifted to 67/33. How would you restore target weights before costs and taxes?</p></div><h3>What to look for</h3><p>Strategic allocation sets long-run targets. Tactical allocation makes deliberate temporary deviations. Diversification depends on correlations and exposure, including through overlapping funds. Compare passive tracking with active approaches, and growth, value and other styles. ESG can inform analysis, screening, stewardship and portfolio construction.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Sell $7,000 of equities and buy $7,000 of bonds, or direct new cash where appropriate. Compare structures by cost, liquidity, trading, guarantees, tax and suitability. Mutual and pooled funds typically transact at calculated NAV under their terms. ETFs trade intraday and market price can differ from NAV. Segregated contracts can offer conditional guarantees. Investment trusts, annuities, hedge funds, labour-sponsored funds and limited partnerships carry distinct restrictions and risks.</p></details>",
+    "questions": [
+      [
+        "Which trade restores the 60/40 target?",
+        1,
+        [
+          [
+            "Buy $7,000 equities",
+            "That adds to the overweight."
+          ],
+          [
+            "Sell $7,000 equities and buy $7,000 bonds",
+            "Move the 7-percentage-point overweight across at the given portfolio value."
+          ],
+          [
+            "Sell half the equities",
+            "The required adjustment is only $7,000."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Accounts, orders and leverage",
+    "minutes": 9,
+    "title": "Accounts, orders and leverage",
+    "body": "<p class=\"practice\">FP-BoK §8.9–8.11 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew wants to buy promptly, then considers borrowing to increase the position. Distinguish execution risk from borrowing risk.</p></div><h3>What to look for</h3><p>Registered and non-registered accounts differ in tax treatment and restrictions. Account structure is separate from the asset it holds. A market order prioritizes execution, while a limit order controls the worst acceptable price and can remain unfilled. A stop order activates under specified conditions and can execute at a different price after a gap. Margin and short sales can magnify losses and may force trading.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>If Drew invests $10,000 cash and $10,000 borrowed, a 20% portfolio decline leaves $16,000 of assets and $10,000 debt. Equity is $6,000, down 40%, before interest and costs. Compare borrowing cost, margin-call risk, liquidity and capacity before using leverage.</p></details>",
+    "questions": [
+      [
+        "Which order caps the purchase price at $40?",
+        2,
+        [
+          [
+            "A market buy",
+            "It prioritizes execution and does not cap price."
+          ],
+          [
+            "A market sell",
+            "That reduces the position."
+          ],
+          [
+            "A $40 buy limit",
+            "Execution requires an available price of $40 or better."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Final self-check",
+    "minutes": 5,
+    "title": "Three quick decisions",
+    "body": "<p>Answer from memory first. Explain each choice in one sentence, then use the feedback to review the reasoning.</p>",
+    "questions": [
+      [
+        "What can improve diversification between holdings?",
+        0,
+        [
+          [
+            "Lower correlation between return drivers",
+            "Different exposures can offset some fluctuations."
+          ],
+          [
+            "A larger number of funds that all track the same index",
+            "The exposures still overlap."
+          ],
+          [
+            "A guarantee that all assets rise together",
+            "Moving together offers little diversification."
+          ]
+        ]
+      ],
+      [
+        "What does a time-weighted return aim to isolate?",
+        1,
+        [
+          [
+            "The client’s exact experience incorporating when they contributed",
+            "That describes money weighting."
+          ],
+          [
+            "Investment performance without the effect of external cash-flow timing",
+            "It links subperiod returns around cash flows."
+          ],
+          [
+            "Only the cash income paid",
+            "Time-weighted return can include price changes."
+          ]
+        ]
+      ],
+      [
+        "What happens to losses on investor equity when a borrowed position falls?",
+        2,
+        [
+          [
+            "They are absorbed automatically by the lender",
+            "The borrower still owes the loan."
+          ],
+          [
+            "They are limited to borrowing costs",
+            "Price losses and interest both affect outcomes."
+          ],
+          [
+            "They can be magnified",
+            "The debt remains while asset value declines."
+          ]
+        ]
+      ]
+    ]
+  }
+];
+
+// Block clipboard actions within the lesson, including when it is embedded.
+for (const action of ["copy", "cut", "paste"]) {
+  document.addEventListener(action, event => event.preventDefault(), { capture: true });
+}
+
+const panel = document.querySelector("#panel");
+const navigation = document.querySelector("#nav");
+const back = document.querySelector("#back");
+const next = document.querySelector("#next");
+const progress = document.querySelector("#progress");
+const count = document.querySelector("#count");
+const answers = sections.map(() => new Map());
+const completed = new Set();
+let current = 0;
+let finished = false;
+
+function updateProgress() {
+  progress.max = sections.length;
+  progress.value = completed.size;
+  count.textContent = completed.size + " of " + sections.length + " sections complete";
+  Array.from(navigation.children).forEach((button, index) => {
+    button.toggleAttribute("data-complete", completed.has(index));
+    if (index === current && !finished) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+    button.querySelector("small").textContent = sections[index].minutes + " min" + (completed.has(index) ? " · Complete" : "");
+  });
+}
+
+function makeQuestion(question, questionIndex, sectionIndex) {
+  const [prompt, correct, options] = question;
+  const fieldset = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = prompt;
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  const feedback = document.createElement("p");
+  feedback.className = "feedback";
+  feedback.setAttribute("role", "status");
+  const buttons = options.map(([label], optionIndex) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      answers[sectionIndex].set(questionIndex, optionIndex);
+      showAnswer(optionIndex);
+    });
+    choices.append(button);
+    return button;
+  });
+  function showAnswer(optionIndex) {
+    buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
+    feedback.textContent = (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+  }
+  fieldset.append(legend, choices, feedback);
+  const recorded = answers[sectionIndex].get(questionIndex);
+  if (recorded !== undefined) showAnswer(recorded);
+  return fieldset;
+}
+
+function showSection(index, moveFocus = true) {
+  current = index;
+  finished = false;
+  const section = sections[index];
+  panel.innerHTML = '<p class="kicker"></p><h2 tabindex="-1"></h2>' + section.body;
+  panel.querySelector(".kicker").textContent = section.name + " · " + section.minutes + " min";
+  panel.querySelector("h2").textContent = section.title;
+  const activity = document.createElement("div");
+  activity.className = "activity";
+  const title = document.createElement("h3");
+  title.textContent = index === sections.length - 1 ? "Check your understanding" : "Your call";
+  activity.append(title, ...section.questions.map((question, number) => makeQuestion(question, number, index)));
+  if (section.questions.length) panel.append(activity);
+  back.disabled = current === 0;
+  next.textContent = current === sections.length - 1 ? "View summary" : "Complete and continue";
+  updateProgress();
+  if (moveFocus) panel.querySelector("h2").focus();
+}
+
+function showSummary() {
+  finished = true;
+  const last = sections.length - 1;
+  const correct = sections[last].questions.filter((question, index) => answers[last].get(index) === question[1]).length;
+  panel.innerHTML = '<p class="kicker">Lesson summary</p><h2 tabindex="-1"></h2><p id="score"></p><div class="case"><strong>Bottom line</strong><p>Revisit any answer you had to change. Try explaining the underlying rule using a different client example.</p></div><p id="summary-next"></p>';
+  panel.querySelector("h2").textContent = completed.size === sections.length ? "Topic 08 complete" : "Review your progress";
+  panel.querySelector("#score").textContent = "Final self-check: " + correct + " of 3 correct, " + answers[last].size + " answered.";
+  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "To go to the next topic, click complete & continue." : "Choose an unfinished section from the lesson menu to complete it.";
+  next.textContent = "Review self-check";
+  updateProgress();
+  panel.querySelector("h2").focus();
+}
+
+sections.forEach((section, index) => {
+  const button = document.createElement("button");
+  button.textContent = section.name;
+  button.append(document.createElement("small"));
+  button.addEventListener("click", () => showSection(index));
+  navigation.append(button);
+});
+back.addEventListener("click", () => showSection(finished ? current : current - 1));
+next.addEventListener("click", () => {
+  if (finished) return showSection(current);
+  completed.add(current);
+  if (current === sections.length - 1) showSummary();
+  else showSection(current + 1);
+});
+showSection(0, false);
+</script>
+</body>
+</html>
