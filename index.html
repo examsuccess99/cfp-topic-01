@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CFP Topic 01 | Who handles what?</title>
+<style>
+:root{color-scheme:light;--ink:#102b2c;--muted:#416064;--teal:#00685d;--line:#ccdcd8;--paper:#fff;--wash:#eff6f3;--gold:#f6cb81}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--wash);font:1rem/1.6 system-ui,sans-serif}button,select{font:inherit}button,select,summary{cursor:pointer}button,select{min-height:44px}button{border:1px solid var(--line);border-radius:.65rem;background:white;color:var(--ink);padding:.55rem .85rem}button:hover,button[aria-current=step]{background:#d6ede5}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:700}button.primary:hover{background:#004d45}a{color:#005b52} :focus-visible{outline:3px solid #9a4b06;outline-offset:3px}
+.skip{position:absolute;top:-10rem;left:1rem;background:white;padding:.5rem}.skip:focus{top:.5rem;z-index:2}
+header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{max-width:1100px;margin:auto}.brand{letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#bdebe0;text-transform:uppercase}.hero{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2rem,5vw,4rem);max-width:21ch;margin:.5rem 0 .8rem}h2{font-size:clamp(1.8rem,4vw,2.65rem);margin-bottom:.75rem}h3{line-height:1.3}.hero p{margin:0;color:#d7ece9}.time{color:var(--gold);font-weight:750;white-space:nowrap}
+.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.3rem;padding:1.3rem 1rem 2rem}.track{background:white;padding:1rem;border:1px solid var(--line);border-radius:1rem;align-self:start}.track strong{display:block}progress{width:100%;accent-color:var(--teal)}nav{display:grid;gap:.35rem;margin-top:.8rem}nav button{text-align:left;font-size:.92rem}nav small{display:block;color:var(--muted)}main{min-width:0}.panel{padding:clamp(1rem,3vw,2.25rem);background:white;border:1px solid var(--line);border-radius:1rem}.kicker{color:var(--teal);font-weight:800;font-size:.88rem}.case{border-left:4px solid var(--teal);background:var(--wash);padding:1rem;margin:1rem 0}.case p:last-child{margin-bottom:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem;margin:1rem 0}.cards div{border:1px solid var(--line);padding:.8rem;border-radius:.65rem}.cards strong{display:block;margin-bottom:.2rem}details{border-top:1px solid var(--line);padding:.65rem 0}summary{font-weight:750;padding:.28rem 0}details p{margin:.55rem 0}.activity{margin:1.2rem 0 0;padding:1rem;background:#f6f9f8;border:1px solid var(--line);border-radius:.8rem}fieldset{margin:.9rem 0 0;padding:0;border:0;min-width:0}legend{font-weight:750;margin-bottom:.45rem}.choices{display:grid;gap:.45rem}.choices button{text-align:left}.choices button[aria-pressed=true]{border:2px solid var(--teal);padding:calc(.55rem - 1px) calc(.85rem - 1px);background:#d6ede5}.feedback{margin:.55rem 0 0;font-weight:550}.feedback:empty{display:none}.footer{display:flex;justify-content:space-between;gap:.5rem;margin-top:1rem;flex-wrap:wrap}.sources{margin-top:1rem;color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}.practice{color:var(--muted);font-size:.93rem}.note{background:#fff6e5;padding:.8rem;border-radius:.5rem}.note p:last-child{margin-bottom:0}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:.75rem}.track nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lesson">Skip to lesson</a>
+<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>Who handles what?</h1><p>Topic 01 · Financial Planning Profession and Financial Services Industry Regulation</p></div><div class="time">45 min · Self-paced</div></div></header>
+<div class="wrap layout">
+<aside class="track"><strong id="progress-label">Lesson progress</strong><progress id="progress" aria-labelledby="progress-label"></progress><div id="count" aria-live="polite"></div><nav id="nav" aria-label="Lesson sections"></nav></aside>
+<main id="lesson" tabindex="-1"><div id="panel" class="panel"></div><div class="footer"><button id="back">Previous</button><button class="primary" id="next">Continue</button></div>
+<details class="sources"><summary>Learning objectives and references</summary>
+<p>Source map for FP Canada Institute, <cite>FP-BoK Topic 01</cite>, version 2.1.0 (November 2023). Profession, §1.1, pp. 3–4. Securities, §1.2, pp. 5–6. Insurance, §1.3, p. 7. Federal oversight, §1.4, pp. 8–10. Consumer protection, §1.5, pp. 11–13.</p>
+<ul><li>Profession and projections — <a target="_blank" rel="noopener" href="https://www.fpcanada.ca/projection-assumption-guidelines">FP Canada guidelines</a></li><li>Securities complaints and current names — <a target="_blank" rel="noopener" href="https://www.ciro.ca/office-investor/how-make-complaint">CIRO</a>, <a target="_blank" rel="noopener" href="https://www.cipf.ca/news/publications/2023/01/02/key-cipf-documents-%28pre-merger%29">CIPF merger</a></li><li>Federal oversight — <a target="_blank" rel="noopener" href="https://fintrac-canafe.canada.ca/individuals-individus/rpt-eng">FINTRAC reports</a>, <a target="_blank" rel="noopener" href="https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/">OPC privacy resources</a></li><li>Coverage policies — <a target="_blank" rel="noopener" href="https://www.cdic.ca/depositors/whats-covered/">CDIC</a>, <a target="_blank" rel="noopener" href="https://assuris.ca/i-am-a-financial-advisor/steps-to-determine-protection/">Assuris</a>, <a target="_blank" rel="noopener" href="https://www.cipf.ca/">CIPF</a>, <a target="_blank" rel="noopener" href="https://www.pacicc.ca/">PACICC</a></li><li>Communications and scams — <a target="_blank" rel="noopener" href="https://crtc.gc.ca/eng/com500/faq500.htm">CRTC CASL guidance</a>, <a target="_blank" rel="noopener" href="https://lnnte-dncl.gc.ca/en">National DNCL</a>, <a target="_blank" rel="noopener" href="https://antifraudcentre-centreantifraude.ca/">Canadian Anti-Fraud Centre</a></li></ul>
+</details>
+<noscript><p>Turn on JavaScript to work through the lesson and receive answer feedback.</p></noscript>
+</main></div>
+<script>
+const sections = [
+{
+name:"Start here", minutes:3, title:"Five messages. Where do you start?",
+body:`<div class="case"><p>It's Monday morning. Your client Maya wants to retire early, her dealer made a trade she questions, her insurer denied a claim, her mother got a suspicious call, and a colleague just asked you to send a client file to a personal email address.</p><p>Think of an airport. A lost bag and a passport problem can happen on the same trip, but each belongs at a different desk. The quickest route starts with naming the problem and what the traveller needs.</p></div>
+<h3>By the end, you can</h3><ul><li>Explain professional responsibilities and the value of an integrated plan.</li><li>Distinguish provincial securities and insurance oversight from federal oversight, and identify complaint routes.</li><li>Explain AML reporting and privacy obligations at CFP depth.</li><li>Match insolvency protection to the institution, calculate example coverage, and respond to unwanted marketing, abuse and scams.</li></ul>
+<p class="practice">Choose an answer to get feedback immediately. You can change your answer or revisit any section. Budget time to explain your reasoning aloud before revealing feedback.</p>`,
+questions:[
+["Which question helps you route Maya’s five messages?",0,[
+["What happened, and what outcome does the client need?","Each message raises a different issue. Identify the activity, institution and desired outcome first."],
+["Which agency has the broadest name?","A broad name tells you little about jurisdiction or remedies. Identify the specific issue first."]]]
+]
+},
+{
+name:"Planning profession", minutes:7, title:"One decision can change the whole plan",
+body:`<div class="case"><p>Maya is 57 and wants to work three days a week. Her employer switched to a defined contribution plan. She supports a parent, has a line of credit and uses a budgeting app. Sketch two effects of earning less this year before opening the case debrief.</p></div>
+<div class="cards"><div><strong>Financial planning</strong>An ongoing process for coordinating financial decisions around a person's goals and circumstances.</div><div><strong>Financial planner</strong>A professional who uses planning knowledge, skills and judgment to guide that process.</div><div><strong>Financial plan</strong>The documented analysis, recommendations and actions that guide the client toward agreed goals.</div></div>
+<details><summary>Case debrief · Follow the ripple effects</summary><p>Fewer hours can cut cash flow and pension contributions. Debt payments compete with savings. A different retirement date changes the years of withdrawals and may affect tax, insurance and estate decisions. A longer lifespan magnifies these effects. Changing family structures and phased retirement affect whose needs to include and when. Fintech can simplify data collection while raising privacy questions. Regulation shapes which activities a planner may carry out.</p><p>Organize the written plan around the engagement scope, client circumstances and goals, assumptions, analysis across relevant areas, prioritized recommendations, implementation responsibilities and review. Good recommendations show how one change affects another part of the plan.</p></details>
+<details><summary>Professional standards and credentials</summary><p>FP Canada certifies CFP and QAFP professionals and oversees their professional standards through its Standards Council, which has a complaints process. Quebec’s Institute of Financial Planning, formerly IQPF, develops and provides professional education. The AMF issues the applicable certificate for using the financial planner title or holding oneself out as offering financial planning services in Quebec.</p><p>The Code of Ethics sets principles such as putting the client first and acting with integrity. Rules of Conduct translate those principles into obligations such as addressing conflicts and protecting confidentiality. Fitness Standards address suitability for certification. Practice Standards guide the engagement from scope through analysis, recommendations, implementation and review. The competency framework connects professional skills and technical knowledge to what a planner must be able to do at the applicable credential level.</p></details>
+<details><summary>Projection assumptions and fiduciary relationships</summary><p>FP Canada and the Institute publish evidence-based long-term assumptions for inputs such as inflation, borrowing rates, investment returns, wage measures and life expectancy. Document the applicable assumptions and test how a change would affect Maya’s plan.</p><p>A fiduciary is someone who owes duties of loyalty and must act in another person’s interests within the scope of that relationship. Factors that can help establish such a relationship include vulnerability, trust, reliance and the representative’s discretion. The facts of the relationship matter.</p></details>`,
+questions:[
+["Maya asks for a retirement date by Friday. What is your first move?",1,[
+["Use the budgeting app’s projected investment return and give her a date.","An app can collect data. A defensible timing recommendation needs documented assumptions and analysis of cash flow, debt and pension savings."],
+["Confirm the scope and goals, then compare full-time and part-time scenarios.","This links earnings, debt, pension savings and retirement timing. Document assumptions and explain the trade-offs."],
+["Send a fund list and leave the retirement calculation to Maya.","Products address one part of the plan. Maya asked for help connecting several financial decisions."]]],
+["Which fact makes a fiduciary relationship more plausible?",0,[
+["Maya relies heavily on the representative, who has discretion over her assets.","Reliance and discretion matter alongside trust and vulnerability. The full facts determine the relationship."],
+["Maya received a generic newsletter.","A newsletter alone tells us little about reliance, vulnerability or discretion."]]]
+]
+},
+{
+name:"Securities & funds", minutes:7, title:"A questioned trade",
+body:`<div class="case"><p>Maya’s investment dealer bought a fund she says she never authorized. She wants the conduct investigated and her loss addressed. Name one route for each goal.</p></div>
+<div class="cards"><div><strong>Provincial and territorial authorities</strong>Legislatures enact securities laws. Authorities such as the OSC, AMF and BCSC administer them, oversee registration, distribution, disclosure, markets and enforcement, and promote investor protection and fair markets.</div><div><strong>CSA</strong>The Canadian Securities Administrators coordinate and harmonize securities regulation across jurisdictions.</div><div><strong>CIRO</strong>The recognized self-regulatory organization oversees member investment and mutual fund dealers and trading on Canadian debt and equity marketplaces within its remit. Recognition orders are issued by securities authorities.</div></div>
+<div class="note"><p><strong>Legacy names in the PDF.</strong> IIROC oversaw investment dealers and trading activity. MFDA oversaw member mutual fund dealers. Their functions were brought together under CIRO. The former CIPF and MFDA IPC also amalgamated into today’s CIPF.</p></div>
+<details><summary>Registration, enforcement and recourse</summary><p>Check registration and permitted activity in the relevant jurisdiction, including where the client resides, and whether distribution is permitted there. Registration and disclosure support investor protection and market integrity. Consequences can include fines, restrictions, training orders, suspension or loss of registration. Serious statutory offences can lead to prosecution through the appropriate authorities.</p><p>For resolution, document the trade, statements and requested remedy in a written complaint to the firm. OBSI can review eligible unresolved complaints. CIRO and securities authorities can investigate conduct within their jurisdiction. Legal action is another route. Match the route to the desired outcome.</p></details>`,
+questions:[
+["Maya seeks reimbursement from a CIRO member. Which sequence fits?",2,[
+["Complain to CSA and ask it to reimburse her.","CSA coordinates regulators. Reimbursement is a dispute-resolution question."],
+["Apply to CIPF immediately.","CIPF generally deals with missing property following a member firm’s insolvency. The dispute here concerns an active dealer and an allegedly unauthorized trade."],
+["Complain to the firm in writing and consider OBSI if the eligible complaint remains unresolved.","Start with the firm for resolution. Maya can also report suspected misconduct directly to CIRO."]]],
+["Which organization harmonizes rules across securities jurisdictions?",1,[
+["CIRO","CIRO oversees member dealers and applicable trading activity under recognition orders."],
+["CSA","CSA coordinates the provincial and territorial securities authorities."],
+["OSFI","OSFI focuses on prudential supervision of federally regulated financial institutions."]]]
+]
+},
+{
+name:"Insurance regulation", minutes:5, title:"A denied claim and a licensing concern",
+body:`<div class="case"><p>Maya’s insurer has denied a disability claim. She also suspects the agent made misleading statements. Explain how you would separate the dispute over the claim from the concern about the agent’s conduct.</p></div>
+<div class="cards"><div><strong>Provincial or territorial oversight</strong>Insurance legislation governs market conduct, distribution, disclosure, licensing and enforcement. Examples include FSRA in Ontario and the AMF in Quebec. Responsibilities may be split between an insurance regulator and a licensing council.</div><div><strong>CCIR and CISRO</strong>CCIR brings insurance regulators together to coordinate oversight. CISRO brings together authorities responsible for regulating insurance intermediaries to promote consistent standards.</div><div><strong>Federal role</strong>OSFI supervises the financial soundness of federally regulated insurers. The Bank Act and related regulations can restrict insurance activities by banks and their employees.</div></div>
+<details><summary>Find the right complaint route</summary><p>Raise the claim with the insurer and use its internal complaint process. For an eligible unresolved life or health insurance complaint, consider OLHI. For eligible home, auto or business property and casualty disputes, consider GIO. Conduct and licensing concerns can go to the applicable regulator. Legal action may also be available. Enforcement may include fines, retraining, licence suspension or revocation. Statutory offences may be prosecuted through the appropriate authorities.</p></details>`,
+questions:[
+["The life and health insurer has given Maya its final position. Where could she take the eligible claim dispute?",0,[
+["OLHI","The OmbudService for Life & Health Insurance handles eligible unresolved life and health insurance complaints."],
+["GIO","GIO is associated with property and casualty disputes such as home and auto insurance."],
+["Assuris","Assuris protects eligible benefits if a member life and health insurer fails. Maya’s issue is a contested claim."]]]
+]
+},
+{
+name:"Federal oversight", minutes:8, title:"Four federal bodies, four different jobs",
+body:`<div class="cards"><div><strong>OSFI · Financial soundness</strong>Supervises federally regulated banks, insurers and certain other institutions, plus federally regulated private pension plans. It assesses risks and sets prudential expectations.</div><div><strong>FINTRAC · Financial intelligence</strong>Receives and analyzes reports from reporting entities and supervises their compliance with anti-money-laundering obligations.</div><div><strong>FCAC · Consumer provisions</strong>Supervises compliance with federal financial consumer protection obligations and promotes financial literacy.</div><div><strong>OPC · Privacy</strong>Oversees federal privacy laws within its remit and investigates complaints. Provincial privacy law may apply, depending on the activity and jurisdiction.</div></div>
+<details><summary>CFP depth · From a red flag to a reporting decision</summary><p>Consider the facts, context and indicators together. Examples include an unclear source of funds, unexplained transfers inconsistent with occupation, a disconnected contact number or an unusually large single insurance premium. A single indicator calls for assessment. Under the PCMLTFA, a reportable suspicious transaction can be completed or attempted, and reasonable grounds to suspect can arise at any dollar amount. Large cash reporting and terrorist property or listed-person reporting have separate triggers. For example, receiving $10,000 or more in cash in one qualifying transaction triggers large cash reporting for a covered reporting entity. Aggregation rules can also apply.</p><p>Escalate internally through the reporting entity’s procedures, document relevant facts and protect report confidentiality. Non-compliance can result in administrative monetary penalties or criminal consequences, depending on the breach. Disclosure about a suspicious transaction report with intent to prejudice a criminal investigation is prohibited.</p></details>
+<details><summary>CFP depth · Explain what each laundering stage does</summary><p><strong>Placement</strong> introduces illicit proceeds into the financial system. <strong>Layering</strong> creates distance from their source through movements or transactions. <strong>Integration</strong> makes proceeds appear to have a legitimate origin. Indicators can surface across banking, trade invoices, mobile payment services, alternative remittance, or high-value goods such as precious metals. Ask which stage a fact suggests and why.</p></details>
+<details><summary>CFP depth · Protect and correct client information</summary><p>Under PIPEDA or applicable provincial privacy legislation, protect personal information such as identity, income, account and health details with appropriate safeguards. Handle purpose, access and disclosure under the applicable rules. Individuals generally may request access and challenge or correct inaccuracies, subject to exceptions. Complaints can lead to investigation and corrective action; remedies and penalties depend on the statute and facts.</p></details>`,
+questions:[
+["A $4,000 attempted transaction raises reasonable grounds to suspect money laundering. What should the employee do?",1,[
+["Wait until the amount reaches $10,000.","That figure relates to a separate large cash reporting trigger. Suspicious transaction reporting has no minimum amount."],
+["Document and escalate using the entity’s compliance procedures for suspicious transaction reporting.","An attempted transaction can qualify. Report handling should follow the applicable obligations and preserve confidentiality."],
+["Tell the customer that a suspicious transaction report will be filed.","External disclosure can compromise confidentiality and investigation. Use the firm’s compliance process."]]],
+["Maya finds another client’s data in a file and wants her own inaccurate income corrected. Which issue is central?",2,[
+["Capital adequacy under OSFI oversight","The issue is handling and correction of personal information."],
+["Consumer disclosure under the securities act","The facts point to privacy safeguards and individual access or correction."],
+["Privacy under PIPEDA or applicable provincial law","Protect both clients’ information, use the approved escalation process and handle the correction request under applicable law."]]]
+]
+},
+{
+name:"Consumer protection", minutes:11, title:"What failed, and what was lost?",
+body:`<div class="case"><p>Maya has savings at a CDIC member, securities at a CIRO member and life insurance with an Assuris member. Her mother also received a call demanding immediate payment. Before opening each reference card, name the event that would activate the coverage or response.</p></div>
+<details open><summary>Insolvency coverage · Match the institution</summary>
+<div class="cards"><div><strong>CDIC · Eligible deposits</strong>Eligible deposits at CDIC members are generally covered up to $100,000, including interest, per insured category per member. Stocks and mutual funds are outside deposit insurance. Member premiums fund coverage. Provincial schemes may cover provincially regulated credit union deposits.</div>
+<div><strong>Assuris · Life and health insurer</strong>Protects eligible benefits with failed member insurers. The formula varies by benefit. For a qualifying death benefit, protection is generally the greater of $1 million or 90% of the benefit, up to the benefit itself. Member life and health insurers fund the system.</div>
+<div><strong>CIPF · Investment dealer insolvency</strong>Protects qualifying missing client property under its policy, subject to eligibility, account categories and limits. General accounts are typically combined for a $1 million limit. Member firms fund coverage. Check the policy, including Quebec mutual fund dealer provisions, and submit a claim within the stated deadline, generally 180 days after insolvency.</div>
+<div><strong>PACICC · Property and casualty insurer</strong>Member-funded compensation can support eligible claims after a member insurer fails. Many home, auto and commercial property and casualty policies can qualify. Check policy type, exclusions, applicable limits and the liquidator’s filing instructions and deadlines.</div></div></details>
+<details><summary>Sales pressure, commercial messages and calls</summary><p>Coercive tied selling uses undue pressure to make purchase of one product a condition of receiving another. For example, a bank employee makes loan approval conditional on purchasing an unrelated investment. Relationship pricing offers a better price for a bundle while preserving the choice to buy separately.</p><p>The CRTC oversees Canada’s Anti-Spam Legislation (CASL) and National Do Not Call List rules. Commercial electronic messages generally require consent, sender identification and an unsubscribe mechanism, subject to exceptions. Non-compliance can bring administrative monetary penalties. Consumers can register home, mobile, fax or VoIP numbers used for residential purposes. Common DNCL exemptions include certain existing business relationships, registered charities, political organizations and surveys. Other telemarketing rules can still apply.</p></details>
+<details><summary>Financial abuse, cognitive decline and fraud</summary><p>Cognitive decline is a deterioration in mental abilities, such as memory, judgment or attention. Repeated missed bills, trouble following familiar explanations and sudden difficulty with decisions may warrant a careful conversation. These are observations and can have many causes. Financial abuse involves improper use or control of someone’s money or property, often through pressure, force or deception. A relative, caregiver or stranger can be responsible. Older adults, people who depend on others and isolated clients may be more vulnerable.</p><p>A sudden demand for payment, impersonation, a romance pitch followed by a transfer request, or an investment guaranteeing unusually high returns are warning signs. Use independent contact details, preserve evidence and involve the financial institution promptly if funds or credentials may be at risk. Contact local police and the Canadian Anti-Fraud Centre for suspected fraud. CAFC collects reports and shares fraud intelligence. For suspected abuse, speak privately with the client when safe, follow firm procedures, and consider local elder-abuse or victim support and police as appropriate. Use emergency services if there is immediate danger.</p></details>`,
+questions:[
+["At one CDIC member, Maya holds eligible personal GICs totalling $120,000 and an eligible TFSA deposit of $35,000, all including interest. What is covered?",1,[
+["$100,000","The personal deposits and TFSA deposit use separate insured categories."],
+["$135,000","The personal category contributes $100,000 and the eligible TFSA deposit contributes $35,000."],
+["$155,000","The $120,000 personal category exceeds its $100,000 cap by $20,000."]]],
+["A failed Assuris member owes a qualifying $1.2 million death benefit. What is protected under the example rule?",2,[
+["$1 million","Compare $1 million with 90% of the benefit and use the greater amount, up to the benefit itself."],
+["$1.2 million","The full benefit exceeds both $1 million and the 90% protection calculation."],
+["$1.08 million","90% × $1.2 million = $1.08 million, which exceeds the $1 million minimum protection threshold in this example."]]],
+["An eligible client has $850,000 of missing securities in a cash account and $300,000 missing in a margin account after a CIPF member insolvency. Assume both are general accounts with no other adjustments. What is the maximum coverage?",0,[
+["$1 million","Combine the two general accounts ($1.15 million) and apply the $1 million category limit."],
+["$1.15 million","The two accounts share a limit. The shortfall is $150,000 in this example."],
+["$0 because they are securities","Eligible missing securities can be covered by CIPF. Market losses on investments are a different issue."]]],
+["Maya’s mother says a caller claiming to be from her bank wants a transfer today. What should she do first?",1,[
+["Call back on the number the caller gave her.","A scammer can supply a convincing callback number. Use the number on her card or the bank’s official site."],
+["Stop the transfer and call the bank using independently verified details.","This protects her funds while she verifies the request. Preserve records and report suspected fraud as appropriate."],
+["Wait for a second call to see if the story sounds the same.","A repeated story can still be fake. Verify independently and alert the bank promptly if anything was shared."]]]
+]
+},
+{
+name:"Final self-check", minutes:4, title:"Three calls before you close the file",
+body:`<p>Make each call from memory. Explain why you chose it in a sentence, then check the feedback. These questions are for practice and do not affect your Thinkific grade.</p>`,
+questions:[
+["Maya’s planner used undocumented assumptions and failed to disclose a conflict. Which route addresses a potential breach of CFP professional standards?",1,[
+["OSFI","OSFI focuses on institutional prudential oversight."],
+["FP Canada Standards Council complaints process","The issue is the conduct of an FP Canada certificant and potential breaches of professional standards."],
+["CDIC","CDIC protects eligible deposits when a member institution fails."]]],
+["A bank offers a lower rate if Maya also uses a chequing account, and the loan remains available separately on disclosed terms. Which concept best fits?",0,[
+["Relationship pricing","Maya can choose the bundle for the discount or take the standalone loan on disclosed terms."],
+["Coercive tied selling","The scenario preserves access to the loan without buying the other product."],
+["CASL consent","CASL concerns commercial electronic messages. This scenario concerns how a bundle is priced."]]],
+["Maya’s fund drops 20% with all units still in her account. Which protection applies to that loss?",2,[
+["CDIC","Mutual fund units are outside deposit insurance."],
+["CIPF","CIPF addresses eligible missing property linked to a member insolvency. Her fund units are accounted for."],
+["Ordinary market risk","The fund lost market value. The facts do not show missing property or an institution failure."]]]
+]
+}
+];
+
+const panel = document.querySelector("#panel");
+const navigation = document.querySelector("#nav");
+const back = document.querySelector("#back");
+const next = document.querySelector("#next");
+const progress = document.querySelector("#progress");
+const count = document.querySelector("#count");
+const answers = sections.map(() => new Map());
+const completed = new Set();
+let current = 0;
+let finished = false;
+
+function updateProgress() {
+  progress.max = sections.length;
+  progress.value = completed.size;
+  count.textContent = completed.size + " of " + sections.length + " sections complete";
+  Array.from(navigation.children).forEach((button, index) => {
+    button.toggleAttribute("data-complete", completed.has(index));
+    if (index === current && !finished) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+    button.querySelector("small").textContent = sections[index].minutes + " min" + (completed.has(index) ? " · Complete" : "");
+  });
+}
+
+function makeQuestion(question, questionIndex, sectionIndex) {
+  const [prompt, correct, options] = question;
+  const fieldset = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = prompt;
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  const feedback = document.createElement("p");
+  feedback.className = "feedback";
+  feedback.setAttribute("role", "status");
+  const buttons = options.map(([label], optionIndex) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      answers[sectionIndex].set(questionIndex, optionIndex);
+      showAnswer(optionIndex);
+    });
+    choices.append(button);
+    return button;
+  });
+  function showAnswer(optionIndex) {
+    buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
+    feedback.textContent = (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+  }
+  fieldset.append(legend, choices, feedback);
+  const recorded = answers[sectionIndex].get(questionIndex);
+  if (recorded !== undefined) showAnswer(recorded);
+  return fieldset;
+}
+
+function showSection(index, moveFocus = true) {
+  current = index;
+  finished = false;
+  const section = sections[index];
+  panel.innerHTML = '<p class="kicker"></p><h2 tabindex="-1"></h2>' + section.body;
+  panel.querySelector(".kicker").textContent = section.name + " · " + section.minutes + " min";
+  panel.querySelector("h2").textContent = section.title;
+  const activity = document.createElement("div");
+  activity.className = "activity";
+  const title = document.createElement("h3");
+  title.textContent = index === sections.length - 1 ? "Check your understanding" : "Your call";
+  activity.append(title, ...section.questions.map((question, number) => makeQuestion(question, number, index)));
+  panel.append(activity);
+  back.disabled = current === 0;
+  next.textContent = current === sections.length - 1 ? "View summary" : "Complete and continue";
+  updateProgress();
+  if (moveFocus) panel.querySelector("h2").focus();
+}
+
+function showSummary() {
+  finished = true;
+  const last = sections.length - 1;
+  const correct = sections[last].questions.filter((question, index) => answers[last].get(index) === question[1]).length;
+  panel.innerHTML = '<p class="kicker">Lesson summary</p><h2 tabindex="-1"></h2><p id="score"></p><div class="case"><strong>Bottom line</strong><p>Start with the activity and jurisdiction, then identify what the client needs. Professional discipline, complaint resolution and insolvency coverage each answer a different question.</p></div><p id="summary-next"></p>';
+  panel.querySelector("h2").textContent = completed.size === sections.length ? "Topic 01 complete" : "Review your progress";
+  panel.querySelector("#score").textContent = "Final self-check: " + correct + " of 3 correct, " + answers[last].size + " answered.";
+  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "When you’re ready, use Thinkific’s course controls to continue." : "Choose an unfinished section from the lesson menu to complete it.";
+  next.textContent = "Review self-check";
+  updateProgress();
+  panel.querySelector("h2").focus();
+}
+
+sections.forEach((section, index) => {
+  const button = document.createElement("button");
+  button.textContent = section.name;
+  button.append(document.createElement("small"));
+  button.addEventListener("click", () => showSection(index));
+  navigation.append(button);
+});
+back.addEventListener("click", () => showSection(finished ? current : current - 1));
+next.addEventListener("click", () => {
+  if (finished) return showSection(current);
+  completed.add(current);
+  if (current === sections.length - 1) showSummary();
+  else showSection(current + 1);
+});
+showSection(0, false);
+</script>
+</body>
+</html>
