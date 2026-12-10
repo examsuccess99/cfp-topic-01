@@ -150,6 +150,11 @@ questions:[
 }
 ];
 
+// Block clipboard actions within the lesson, including when it is embedded.
+for (const action of ["copy", "cut", "paste"]) {
+  document.addEventListener(action, event => event.preventDefault(), { capture: true });
+}
+
 const panel = document.querySelector("#panel");
 const navigation = document.querySelector("#nav");
 const back = document.querySelector("#back");
@@ -230,7 +235,7 @@ function showSummary() {
   panel.innerHTML = '<p class="kicker">Lesson summary</p><h2 tabindex="-1"></h2><p id="score"></p><div class="case"><strong>Bottom line</strong><p>Start with the activity and jurisdiction, then identify what the client needs. Professional discipline, complaint resolution and insolvency coverage each answer a different question.</p></div><p id="summary-next"></p>';
   panel.querySelector("h2").textContent = completed.size === sections.length ? "Topic 01 complete" : "Review your progress";
   panel.querySelector("#score").textContent = "Final self-check: " + correct + " of 3 correct, " + answers[last].size + " answered.";
-  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "When you’re ready, use Thinkific’s course controls to continue." : "Choose an unfinished section from the lesson menu to complete it.";
+  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "To go to the next topic, click complete & continue." : "Choose an unfinished section from the lesson menu to complete it.";
   next.textContent = "Review self-check";
   updateProgress();
   panel.querySelector("h2").focus();
