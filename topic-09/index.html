@@ -301,8 +301,8 @@ function makeQuestion(question, questionIndex, sectionIndex) {
   function showAnswer(optionIndex) {
     buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
     feedback.textContent = isPractice
-      ? (optionIndex === correct ? "Correct. " : "Try again. ") + "See the answer explanation below."
-      : (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+      ? (optionIndex === correct ? "Correct. " : "Incorrect. ") + "See the answer explanation below."
+      : (optionIndex === correct ? "Correct. " : "Incorrect. ") + options[optionIndex][1];
     explanation.hidden = !isPractice;
   }
   fieldset.append(legend, choices, feedback);
