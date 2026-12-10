@@ -11,6 +11,7 @@
 header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{max-width:1100px;margin:auto}.brand{letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#bdebe0;text-transform:uppercase}.hero{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2rem,5vw,4rem);max-width:21ch;margin:.5rem 0 .8rem}h2{font-size:clamp(1.8rem,4vw,2.65rem);margin-bottom:.75rem}h3{line-height:1.3}.hero p{margin:0;color:#d7ece9}.time{color:var(--gold);font-weight:750;white-space:nowrap}
 .layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.3rem;padding:1.3rem 1rem 2rem}.track{background:white;padding:1rem;border:1px solid var(--line);border-radius:1rem;align-self:start}.track strong{display:block}progress{width:100%;accent-color:var(--teal)}nav{display:grid;gap:.35rem;margin-top:.8rem}nav button{text-align:left;font-size:.92rem}nav small{display:block;color:var(--muted)}main{min-width:0}.panel{padding:clamp(1rem,3vw,2.25rem);background:white;border:1px solid var(--line);border-radius:1rem}.kicker{color:var(--teal);font-weight:800;font-size:.88rem}.case{border-left:4px solid var(--teal);background:var(--wash);padding:1rem;margin:1rem 0}.case p:last-child{margin-bottom:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem;margin:1rem 0}.cards div{border:1px solid var(--line);padding:.8rem;border-radius:.65rem}.cards strong{display:block;margin-bottom:.2rem}details{border-top:1px solid var(--line);padding:.65rem 0}summary{font-weight:750;padding:.28rem 0}details p{margin:.55rem 0}.activity{margin:1.2rem 0 0;padding:1rem;background:#f6f9f8;border:1px solid var(--line);border-radius:.8rem}fieldset{margin:.9rem 0 0;padding:0;border:0;min-width:0}legend{font-weight:750;margin-bottom:.45rem}.choices{display:grid;gap:.45rem}.choices button{text-align:left}.choices button[aria-pressed=true]{border:2px solid var(--teal);padding:calc(.55rem - 1px) calc(.85rem - 1px);background:#d6ede5}.feedback{margin:.55rem 0 0;font-weight:550}.feedback:empty{display:none}.footer{display:flex;justify-content:space-between;gap:.5rem;margin-top:1rem;flex-wrap:wrap}.sources{margin-top:1rem;color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}.practice{color:var(--muted);font-size:.93rem}.note{background:#fff6e5;padding:.8rem;border-radius:.5rem}.note p:last-child{margin-bottom:0}
 @media(max-width:720px){.layout{grid-template-columns:1fr;gap:.75rem}.track nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+.answer-explanation{margin:.65rem 0 1rem;padding:.8rem;background:white;border:1px solid var(--line);border-radius:.65rem}.answer-explanation h4{margin:0 0 .4rem}.answer-explanation ul{padding-left:1.35rem;margin:.5rem 0 0}.answer-explanation li+li{margin-top:.55rem}.answer-explanation p{margin:.25rem 0 .5rem}.answer-explanation math{display:block;max-width:100%;overflow-x:auto;margin:.55rem 0;font-size:clamp(.8rem,2.5vw,1.12rem)}
 </style>
 </head>
 <body>
@@ -227,6 +228,13 @@ function updateProgress() {
   });
 }
 
+const workedExamples = [
+  [
+    "What is the simplified reduction for CPP",
+    "<p>Use the early-start adjustment of 0.6% for each month before age 65. A standard pension multiplied by 92.8% gives the reduced amount in this example.</p><math display=\"block\"><mtext>Reduction</mtext><mo>=</mo><mn>12</mn><mo>×</mo><mn>0.6%</mn><mo>=</mo><mn>7.2%</mn></math>"
+  ]
+];
+
 function makeQuestion(question, questionIndex, sectionIndex) {
   const [prompt, correct, options] = question;
   const fieldset = document.createElement("fieldset");
@@ -237,6 +245,35 @@ function makeQuestion(question, questionIndex, sectionIndex) {
   const feedback = document.createElement("p");
   feedback.className = "feedback";
   feedback.setAttribute("role", "status");
+  const isPractice = sectionIndex < sections.length - 1;
+  const explanation = document.createElement("div");
+  explanation.className = "answer-explanation";
+  explanation.hidden = true;
+  if (isPractice) {
+    const heading = document.createElement("h4");
+    heading.textContent = "Answer explanation";
+    explanation.append(heading);
+
+    const working = workedExamples.find(([prefix]) => prompt.startsWith(prefix));
+    if (working) {
+      const steps = document.createElement("div");
+      steps.innerHTML = working[1];
+      explanation.append(steps);
+    }
+
+    const breakdown = document.createElement("ul");
+    options.forEach(([label, reason], index) => {
+      const item = document.createElement("li");
+      const choice = document.createElement("strong");
+      choice.textContent = (index === correct ? "Correct — " : "Incorrect — ") + label;
+      const rationale = document.createElement("p");
+      rationale.textContent = reason;
+      item.append(choice, rationale);
+      breakdown.append(item);
+    });
+    explanation.append(breakdown);
+  }
+
   const buttons = options.map(([label], optionIndex) => {
     const button = document.createElement("button");
     button.textContent = label;
@@ -250,9 +287,13 @@ function makeQuestion(question, questionIndex, sectionIndex) {
   });
   function showAnswer(optionIndex) {
     buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
-    feedback.textContent = (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+    feedback.textContent = isPractice
+      ? (optionIndex === correct ? "Correct. " : "Try again. ") + "See the answer explanation below."
+      : (optionIndex === correct ? "Correct. " : "Try again. ") + options[optionIndex][1];
+    explanation.hidden = !isPractice;
   }
   fieldset.append(legend, choices, feedback);
+  if (isPractice) fieldset.append(explanation);
   const recorded = answers[sectionIndex].get(questionIndex);
   if (recorded !== undefined) showAnswer(recorded);
   return fieldset;
