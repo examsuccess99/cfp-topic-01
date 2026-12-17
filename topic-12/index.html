@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FP 12 · Human Behaviour</title>
+<style>
+:root{color-scheme:light;--ink:#102b2c;--muted:#416064;--teal:#00685d;--line:#ccdcd8;--paper:#fff;--wash:#eff6f3;--gold:#f6cb81}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--wash);font:1rem/1.6 system-ui,sans-serif}button,select{font:inherit}button,select,summary{cursor:pointer}button,select{min-height:44px}button{border:1px solid var(--line);border-radius:.65rem;background:white;color:var(--ink);padding:.55rem .85rem}button:hover,button[aria-current=step]{background:#d6ede5}button:disabled{opacity:.55;cursor:default}button.primary{background:var(--teal);color:white;border-color:var(--teal);font-weight:700}button.primary:hover{background:#004d45}a{color:#005b52} :focus-visible{outline:3px solid #9a4b06;outline-offset:3px}
+.skip{position:absolute;top:-10rem;left:1rem;background:white;padding:.5rem}.skip:focus{top:.5rem;z-index:2}
+header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{max-width:1100px;margin:auto}.brand{letter-spacing:.12em;font-size:.78rem;font-weight:800;color:#bdebe0;text-transform:uppercase}.hero{display:flex;justify-content:space-between;align-items:end;gap:1rem;flex-wrap:wrap}h1,h2,h3,p{margin-top:0}h1,h2{font-family:Georgia,serif;line-height:1.08}h1{font-size:clamp(2rem,5vw,4rem);max-width:21ch;margin:.5rem 0 .8rem}h2{font-size:clamp(1.8rem,4vw,2.65rem);margin-bottom:.75rem}h3{line-height:1.3}.hero p{margin:0;color:#d7ece9}.time{color:var(--gold);font-weight:750;white-space:nowrap}
+.layout{display:grid;grid-template-columns:235px minmax(0,1fr);gap:1.3rem;padding:1.3rem 1rem 2rem}.track{background:white;padding:1rem;border:1px solid var(--line);border-radius:1rem;align-self:start}.track strong{display:block}progress{width:100%;accent-color:var(--teal)}nav{display:grid;gap:.35rem;margin-top:.8rem}nav button{text-align:left;font-size:.92rem}nav small{display:block;color:var(--muted)}main{min-width:0}.panel{padding:clamp(1rem,3vw,2.25rem);background:white;border:1px solid var(--line);border-radius:1rem}.kicker{color:var(--teal);font-weight:800;font-size:.88rem}.case{border-left:4px solid var(--teal);background:var(--wash);padding:1rem;margin:1rem 0}.case p:last-child{margin-bottom:0}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:.7rem;margin:1rem 0}.cards div{border:1px solid var(--line);padding:.8rem;border-radius:.65rem}.cards strong{display:block;margin-bottom:.2rem}details{border-top:1px solid var(--line);padding:.65rem 0}summary{font-weight:750;padding:.28rem 0}details p{margin:.55rem 0}.activity{margin:1.2rem 0 0;padding:1rem;background:#f6f9f8;border:1px solid var(--line);border-radius:.8rem}fieldset{margin:.9rem 0 0;padding:0;border:0;min-width:0}legend{font-weight:750;margin-bottom:.45rem}.choices{display:grid;gap:.45rem}.choices button{text-align:left}.choices button[aria-pressed=true]{border:2px solid var(--teal);padding:calc(.55rem - 1px) calc(.85rem - 1px);background:#d6ede5}.feedback{margin:.55rem 0 0;font-weight:550}.feedback:empty{display:none}.footer{display:flex;justify-content:space-between;gap:.5rem;margin-top:1rem;flex-wrap:wrap}.sources{margin-top:1rem;color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}.practice{color:var(--muted);font-size:.93rem}.note{background:#fff6e5;padding:.8rem;border-radius:.5rem}.note p:last-child{margin-bottom:0}
+@media(max-width:720px){.layout{grid-template-columns:1fr;gap:.75rem}.track nav{grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}}
+
+.answer-explanation{margin:.65rem 0 1rem;padding:.8rem;background:white;border:1px solid var(--line);border-radius:.65rem}.answer-explanation h4{margin:0 0 .4rem}.answer-explanation ul{padding-left:1.35rem;margin:.5rem 0 0}.answer-explanation li+li{margin-top:.55rem}.answer-explanation p{margin:.25rem 0 .5rem}
+
+.equation{display:flex;align-items:center;flex-wrap:wrap;gap:.2em .36em;margin:.6rem 0 1rem;padding:.15em 0;font:clamp(.9rem,2.3vw,1.125rem)/1.5 Georgia,serif}
+.equation-var{font-style:italic}
+.equation-group,.equation-power{display:inline-block;white-space:nowrap}
+.equation-power sup{font-size:.74em;line-height:0;vertical-align:super}
+.equation-fraction{display:inline-grid;grid-template-rows:auto auto;text-align:center;max-width:100%;line-height:1.35}
+.equation-fraction-top{border-bottom:1px solid currentColor;padding:.12em .38em}
+.equation-fraction-bottom{padding:.12em .38em}
+
+.exam-teaching{margin:1rem 0 1.5rem;padding:1rem;background:#f2f8f6;border-left:4px solid var(--teal);border-radius:.55rem}
+.exam-teaching h3{margin:0 0 .65rem}.exam-teaching p{margin:.55rem 0}
+.exam-teaching table{width:100%;table-layout:fixed;border-collapse:collapse;margin:.7rem 0 1rem;font-size:.93rem}
+.exam-teaching th,.exam-teaching td{text-align:left;vertical-align:top;overflow-wrap:anywhere;padding:.45rem;border:1px solid var(--line)}
+.exam-teaching thead th{background:#d6ede5}.exam-teaching tbody th,.exam-teaching td{background:white}
+@media(max-width:480px){.exam-teaching{padding:.6rem}.exam-teaching th,.exam-teaching td{padding:.3rem;font-size:.82rem}}
+</style>
+</head>
+<body>
+<a class="skip" href="#lesson">Skip to lesson</a>
+<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>How clients make financial decisions</h1><p>Topic 12 · Human Behaviour</p></div><div class="time">About 74 min · Self-paced</div></div></header>
+<div class="wrap layout">
+<aside class="track"><strong id="progress-label">Lesson progress</strong><progress id="progress" aria-labelledby="progress-label"></progress><div id="count" aria-live="polite"></div><nav id="nav" aria-label="Lesson sections"></nav></aside>
+<main id="lesson" tabindex="-1"><div id="panel" class="panel"></div><div class="footer"><button id="back">Previous</button><button class="primary" id="next">Continue</button></div>
+<details class="sources"><summary>Learning objectives and references</summary><p><a href="https://www.fpcanada.ca/docs/professionalsitelibraries/bok/fp-bok---version-2-1-0---topic-12---human-behaviour.pdf" target="_blank" rel="noopener">FP Canada Body of Knowledge, Topic 12 · Human Behaviour</a></p><p>Sections 12.1.1–12.1.4 cover decision-making and behaviour. Sections 12.2.1–12.2.3 cover trust, communication and motivation.</p></details>
+<noscript><p>Turn on JavaScript to work through the lesson and receive answer feedback.</p></noscript>
+</main></div>
+<script>
+const sections = [
+  {
+    "name": "Start here",
+    "minutes": 3,
+    "title": "How clients make financial decisions",
+    "body": "<p>You bring the numbers. Your client brings a history, values and emotions. In this lesson, use the same client case to identify biases, adjust how you communicate and support a behaviour change.</p>",
+    "questions": []
+  },
+  {
+    "name": "The brain and financial decisions",
+    "minutes": 11,
+    "title": "The brain and financial decisions",
+    "body": "<div class=\"case\"><h3>Client case</h3><p>Jordan receives an inheritance after a difficult year. A relative pitches an investment with a deadline of “tonight.” Before the meeting, identify two reasons Jordan may decide differently today than after a night to reflect.</p></div><section class=\"exam-teaching\"><h3>What to know</h3><p>The central limbic system is associated with emotion, reward and rapid intuitive reactions. It helps flag urgency and opportunities, but an immediate reward can dominate a long-term goal. The prefrontal cortex supports planning, comparison, impulse control and anticipating consequences. These processes interact. Time pressure, stress, fatigue, complexity and limited information can make deliberate analysis harder. A clear deadline, a short list of alternatives, and a client-defined decision criterion can make a decision easier. Give Jordan time, ask what the deadline actually changes and verify the facts before discussing a commitment.</p></section>",
+    "questions": [
+      [
+        "What is the best first response to the same-day sales deadline?",
+        1,
+        [
+          [
+            "Assume urgency is evidence of a better investment",
+            "A deadline can influence emotion without improving expected return."
+          ],
+          [
+            "Ask what happens if Jordan waits, and compare the proposal with the client's goals and alternatives",
+            "This slows a pressured decision and makes the trade-off testable."
+          ],
+          [
+            "List every available product immediately",
+            "Too much information under pressure may make comparison harder."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Values, money behaviour and grief",
+    "minutes": 11,
+    "title": "Values, money behaviour and grief",
+    "body": "<div class=\"case\"><h3>Client case</h3><p>Jordan says the inheritance feels like security and freedom. A sibling sees it as an obligation to family. Sort the case into a value, an emotion and a financial constraint.</p></div><section class=\"exam-teaching\"><h3>What to know</h3><p>Maslow's hierarchy describes physiological needs, safety, belonging, esteem and self-actualization. A client worried about food, housing or job security may prioritize near-term stability over long-term growth. Culture, family, religion, socioeconomic circumstances and experiences can shape beliefs about money as security, status, autonomy, love, control or responsibility. Ask what wealth would allow the client to do and which obligations they consider non-negotiable.</p><p>Money behaviours can include compulsive buying or gambling, hoarding, hiding debt from a partner, overspending or underspending relative to means, working excessively, financial enabling, dependency, financial paralysis and extreme risk-seeking or avoidance. Describe observed behaviour and its cash-flow impact, and refer when specialist help is appropriate. A vow of poverty may be an explicit or implicit commitment to avoid wealth. Sudden wealth syndrome describes adjustment difficulties after a large, rapid change in wealth.</p><p>Grief can follow bereavement, illness, job loss, separation or catastrophic loss of property. Denial, anger, bargaining, depression and acceptance are possible experiences, with individual timing and order. Grief may affect concentration, decision confidence and follow-through. Mental depletion describes diminished capacity after sustained cognitive or emotional demands. Signs can include confusion, rigid thinking, fatigue, impulsivity and disrupted habits. Validate emotion, clarify urgent obligations, reduce the number of decisions and reschedule discretionary work where appropriate.</p></section>",
+    "questions": [
+      [
+        "Jordan is struggling to absorb information after a bereavement. What should the planner do?",
+        2,
+        [
+          [
+            "Present the entire plan and require an immediate response",
+            "A large decision load can undermine comprehension."
+          ],
+          [
+            "Assume Jordan will progress through grief on a fixed timeline",
+            "Grief differs across individuals and situations."
+          ],
+          [
+            "Prioritize urgent decisions, summarize the next step and reschedule optional decisions",
+            "This addresses practical deadlines while reducing cognitive load."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Heuristics and biases",
+    "minutes": 11,
+    "title": "Heuristics and biases",
+    "body": "<div class=\"case\"><h3>Client case</h3><p>Jordan wants to hold a concentrated stock until it recovers to the original $50 purchase price. A neighbour's recent profit in the same stock makes Jordan confident. Identify the reference point and the information being overweighted.</p></div><section class=\"exam-teaching\"><h3>What to know</h3><p>A heuristic is a shortcut that saves attention or time. Affect uses a feeling as evidence, availability favours easily recalled events, representativeness infers likelihood from resemblance, and anchoring starts from a reference value and adjusts insufficiently. A bias is a systematic tendency that can distort judgment. Culture, beliefs, health and learned habits can affect which biases arise.</p><p>Belief perseverance includes conservatism (slow updating), confirmation (seeking supporting evidence), cognitive dissonance (discomfort with conflicting views), hindsight (believing a past outcome was obvious), illusion of control (overstating influence) and representativeness (neglecting base rates). Information processing includes anchoring, availability and recency, framing, self-attribution, sunk-cost bias and outcome bias. Emotional biases include affinity, disposition, endowment, loss aversion, overconfidence, regret aversion, self-control and status quo.</p><p>A planner can also assume the client shares their background (curse of knowledge), underestimate another's emotional state (empathy gap), project their own preferences, assume others can read their intentions (illusion of transparency), assume their own interpretation is fully objective (naive realism), overattribute actions to character or rely on one presentation format.</p><p>Mental accounting labels money by origin or purpose. It can help ring-fence an emergency fund, or lead a client to spend a refund while carrying costly debt. Reference points include purchase price, current value, prior peak, goal, zero and status quo. Compare probabilities, dollar outcomes and percentage outcomes. Reframe Jordan's decision around the current position and forward-looking alternatives.</p></section>",
+    "questions": [
+      [
+        "Which bias best explains treating the original $50 price as the necessary exit point?",
+        0,
+        [
+          [
+            "Anchoring",
+            "The original price becomes an overly influential reference point for a decision about future outcomes."
+          ],
+          [
+            "Availability",
+            "Availability could explain the attention given to the neighbour’s recent gains."
+          ],
+          [
+            "Self-attribution",
+            "This would involve claiming disproportionate credit for investment successes."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "The change process",
+    "minutes": 11,
+    "title": "The change process",
+    "body": "<div class=\"case\"><h3>Client case</h3><p>Jordan agrees that high-interest debt is expensive but is unsure about reducing discretionary spending. Decide which stage best fits and what kind of next step fits that stage.</p></div><section class=\"exam-teaching\"><h3>What to know</h3><p>Pre-contemplation means the client is not considering change. Contemplation involves ambivalence. Preparation builds a goal and action plan. Action implements. Maintenance sustains the new habit. Termination can reflect durable change, while relapse is a return to earlier behaviour and provides information for redesign. Movement can be nonlinear.</p><p>A plan identifies the behaviour, motivation, tasks, barriers, timetable and success measures. Match support to readiness. For an ambivalent client, explore reasons and costs. For a client ready to act, agree on a specific manageable step. For maintenance, check results and revise after setbacks. An example is an automatic $100 payday transfer toward debt with a scheduled review after two pay periods.</p></section>",
+    "questions": [
+      [
+        "Jordan understands the issue and is still weighing the trade-off. Which stage fits?",
+        1,
+        [
+          [
+            "Action",
+            "No change has been implemented yet."
+          ],
+          [
+            "Contemplation",
+            "Jordan sees reasons for change and remains ambivalent."
+          ],
+          [
+            "Maintenance",
+            "There is no sustained new habit yet."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Trust and communication",
+    "minutes": 11,
+    "title": "Trust and communication",
+    "body": "<div class=\"case\"><h3>Client case</h3><p>One spouse wants the decision in two minutes. The other wants time to read the calculation. Both are quiet when the planner describes risk. Plan a response that checks each person's understanding.</p></div><section class=\"exam-teaching\"><h3>What to know</h3><p>Trust reflects character (integrity, concern, reliability) and competence (knowledge and ability to deliver). Build it by listening, protecting confidentiality, disclosing conflicts, explaining assumptions, doing what was promised and admitting uncertainty.</p><p>Communication includes sender, receiver, message, medium, context, noise and feedback. Physical barriers, jargon, system design, attitudes, emotional stress and assumptions can distort meaning. Noise can be physical, physiological, psychological or semantic. Use active listening, open prompts, clarification, summaries, wait time and teach-back. Voice pitch, pace, inflection and intensity, plus eye contact, posture, expression and gestures, can affect interpretation. Check rather than infer.</p><p>An emotive client may engage through conversation and examples. A directive client may favour concise options and decisions. A reflective client may want detail and thinking time. A supportive client may value reassurance, rapport and collaboration. Communication-style bias is a tendency to prefer familiar styles. Ask each client what format they prefer and adapt the delivery.</p></section>",
+    "questions": [
+      [
+        "What checks understanding of the risk discussion?",
+        2,
+        [
+          [
+            "Treat silence as agreement",
+            "Silence can reflect uncertainty, deference or time needed to think."
+          ],
+          [
+            "Give both clients the same longer technical report immediately",
+            "Extra detail can help one client but does not itself confirm understanding."
+          ],
+          [
+            "Ask each spouse to explain the trade-off in their own words",
+            "Teach-back gives feedback about what each person heard and understood."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Motivation and sustaining change",
+    "minutes": 11,
+    "title": "Motivation and sustaining change",
+    "body": "<div class=\"case\"><h3>Client case</h3><p>Jordan says, “I want to save, but if I set up transfers I’ll feel trapped.” Write one response that acknowledges both sides, then propose a small reversible test.</p></div><section class=\"exam-teaching\"><h3>What to know</h3><p>Readiness depends on seeing a need, finding the change worthwhile and believing it is possible. Resistance can appear as missed meetings, agreement without action, defensiveness or short responses. Ask about cost, uncertainty, values, confidence and practical barriers. Simple, supported, near-term changes usually require less effort than a broad permanent lifestyle change. Promotion framing focuses on achieving a goal. Prevention framing focuses on avoiding an unwanted outcome.</p><p>Motivational interviewing is a collaborative conversation that elicits the client's reasons for change and respects autonomy. Use open questions, affirmations, reflective listening and summaries. A simple reflection paraphrases, a double-sided reflection captures both motives, and an amplified reflection can gently test the stated barrier when used carefully. Reframing offers another perspective, shifting focus moves past an impasse, and coming alongside acknowledges resistance. Empathy involves understanding and acknowledging the person's perspective. Self-efficacy is confidence in the ability to carry out a behaviour.</p><p>Link the goal to what the client values. Structure change with one measurable step, a cue, an agreed review and a response to setbacks. Pre-commitments include automatic savings, a cooling-off period, a rule for allocating a raise or limiting access to discretionary credit. Paying yourself first can make saving feel less like a later loss. Celebrate observable progress and revise the plan with the client.</p></section>",
+    "questions": [
+      [
+        "Which reply is a double-sided reflection?",
+        0,
+        [
+          [
+            "You want to make progress on savings, and you also want to keep enough flexibility for surprises.",
+            "It captures both the reason to change and the cost Jordan anticipates."
+          ],
+          [
+            "You need to set up the transfer right now.",
+            "An order bypasses the client’s concern and choice."
+          ],
+          [
+            "There is no reason to worry because the math works.",
+            "The calculation does not address Jordan’s concern about flexibility."
+          ]
+        ]
+      ]
+    ]
+  },
+  {
+    "name": "Final self-check",
+    "minutes": 5,
+    "title": "Apply the concepts",
+    "body": "<p>Use the client's words and actions to identify the relevant concept and choose a response.</p>",
+    "questions": [
+      [
+        "A client chooses a “90% chance of success” but rejects an identical “10% chance of failure.” What is the likely influence?",
+        1,
+        [
+          [
+            "Sunk-cost bias",
+            "The decision does not involve an irrecoverable prior cost."
+          ],
+          [
+            "Framing",
+            "The probability is unchanged. Presenting it as a gain or loss changes the response."
+          ],
+          [
+            "Endowment bias",
+            "Endowment concerns higher valuation of something already owned."
+          ]
+        ]
+      ],
+      [
+        "A client has made the first three automatic transfers and asks how to keep the habit going. What fits the task?",
+        0,
+        [
+          [
+            "Review successes and agree how to handle a missed transfer",
+            "This supports maintenance and builds confidence in restarting."
+          ],
+          [
+            "Return to debating whether change is needed",
+            "The client has already implemented the change."
+          ],
+          [
+            "Collect a longer list of possible investments",
+            "The present challenge is sustaining a behaviour."
+          ]
+        ]
+      ],
+      [
+        "What does self-efficacy describe?",
+        2,
+        [
+          [
+            "The planner's authority to make trades",
+            "That concerns authorization, not confidence in the ability to change."
+          ],
+          [
+            "How strongly a client wants a specific outcome",
+            "Desire matters, but willingness alone differs from perceived ability."
+          ],
+          [
+            "The client's confidence they can carry out the action",
+            "Past success, manageable steps and supportive feedback can build that confidence."
+          ]
+        ]
+      ]
+    ]
+  }
+];
+
+// Block clipboard actions within the lesson, including when it is embedded.
+for (const action of ["copy", "cut", "paste"]) {
+  document.addEventListener(action, event => event.preventDefault(), { capture: true });
+}
+
+const panel = document.querySelector("#panel");
+const navigation = document.querySelector("#nav");
+const back = document.querySelector("#back");
+const next = document.querySelector("#next");
+const progress = document.querySelector("#progress");
+const count = document.querySelector("#count");
+const answers = sections.map(() => new Map());
+const completed = new Set();
+let current = 0;
+let finished = false;
+
+function updateProgress() {
+  progress.max = sections.length;
+  progress.value = completed.size;
+  count.textContent = completed.size + " of " + sections.length + " sections complete";
+  Array.from(navigation.children).forEach((button, index) => {
+    button.toggleAttribute("data-complete", completed.has(index));
+    if (index === current && !finished) button.setAttribute("aria-current", "step");
+    else button.removeAttribute("aria-current");
+    button.querySelector("small").textContent = sections[index].minutes + " min" + (completed.has(index) ? " · Complete" : "");
+  });
+}
+
+const workedExamples = [];
+
+function makeQuestion(question, questionIndex, sectionIndex) {
+  const [prompt, correct, options] = question;
+  const fieldset = document.createElement("fieldset");
+  const legend = document.createElement("legend");
+  legend.textContent = prompt;
+  const choices = document.createElement("div");
+  choices.className = "choices";
+  const feedback = document.createElement("p");
+  feedback.className = "feedback";
+  feedback.setAttribute("role", "status");
+  const isPractice = sectionIndex < sections.length - 1;
+  const explanation = document.createElement("div");
+  explanation.className = "answer-explanation";
+  explanation.hidden = true;
+  if (isPractice) {
+    const heading = document.createElement("h4");
+    heading.textContent = "Answer explanation";
+    explanation.append(heading);
+
+    const working = workedExamples.find(([prefix]) => prompt.startsWith(prefix));
+    if (working) {
+      const steps = document.createElement("div");
+      steps.innerHTML = working[1];
+      explanation.append(steps);
+    }
+
+    const breakdown = document.createElement("ul");
+    options.forEach(([label, reason], index) => {
+      const item = document.createElement("li");
+      const choice = document.createElement("strong");
+      choice.textContent = (index === correct ? "Correct — " : "Incorrect — ") + label;
+      const rationale = document.createElement("p");
+      rationale.textContent = reason;
+      item.append(choice, rationale);
+      breakdown.append(item);
+    });
+    explanation.append(breakdown);
+  }
+
+  const buttons = options.map(([label], optionIndex) => {
+    const button = document.createElement("button");
+    button.textContent = label;
+    button.setAttribute("aria-pressed", "false");
+    button.addEventListener("click", () => {
+      answers[sectionIndex].set(questionIndex, optionIndex);
+      showAnswer(optionIndex);
+    });
+    choices.append(button);
+    return button;
+  });
+  function showAnswer(optionIndex) {
+    buttons.forEach((button, index) => button.setAttribute("aria-pressed", String(index === optionIndex)));
+    feedback.textContent = isPractice
+      ? (optionIndex === correct ? "Correct. " : "Incorrect. ") + "See the answer explanation below."
+      : (optionIndex === correct ? "Correct. " : "Incorrect. ") + options[optionIndex][1];
+    explanation.hidden = !isPractice;
+  }
+  fieldset.append(legend, choices, feedback);
+  if (isPractice) fieldset.append(explanation);
+  const recorded = answers[sectionIndex].get(questionIndex);
+  if (recorded !== undefined) showAnswer(recorded);
+  return fieldset;
+}
+
+function showSection(index, moveFocus = true) {
+  current = index;
+  finished = false;
+  const section = sections[index];
+  panel.innerHTML = '<p class="kicker"></p><h2 tabindex="-1"></h2>' + section.body;
+  panel.querySelector(".kicker").textContent = section.name + " · " + section.minutes + " min";
+  panel.querySelector("h2").textContent = section.title;
+  const activity = document.createElement("div");
+  activity.className = "activity";
+  const title = document.createElement("h3");
+  title.textContent = index === sections.length - 1 ? "Check your understanding" : "Your call";
+  activity.append(title, ...section.questions.map((question, number) => makeQuestion(question, number, index)));
+  if (section.questions.length) panel.append(activity);
+  back.disabled = current === 0;
+  next.textContent = current === sections.length - 1 ? "View summary" : "Complete and continue";
+  updateProgress();
+  if (moveFocus) panel.querySelector("h2").focus();
+}
+
+function showSummary() {
+  finished = true;
+  const last = sections.length - 1;
+  const correct = sections[last].questions.filter((question, index) => answers[last].get(index) === question[1]).length;
+  panel.innerHTML = '<p class="kicker">Lesson summary</p><h2 tabindex="-1"></h2><p id="score"></p><div class="case"><strong>Bottom line</strong><p>Revisit any answer you had to change. Try explaining the underlying rule using a different client example.</p></div><p id="summary-next"></p>';
+  panel.querySelector("h2").textContent = completed.size === sections.length ? "Topic 12 complete" : "Review your progress";
+  panel.querySelector("#score").textContent = "Final self-check: " + correct + " of 3 correct, " + answers[last].size + " answered.";
+  panel.querySelector("#summary-next").textContent = completed.size === sections.length ? "To go to the next topic, click complete & continue." : "Choose an unfinished section from the lesson menu to complete it.";
+  next.textContent = "Review self-check";
+  updateProgress();
+  panel.querySelector("h2").focus();
+}
+
+sections.forEach((section, index) => {
+  const button = document.createElement("button");
+  button.textContent = section.name;
+  button.append(document.createElement("small"));
+  button.addEventListener("click", () => showSection(index));
+  navigation.append(button);
+});
+back.addEventListener("click", () => showSection(finished ? current : current - 1));
+next.addEventListener("click", () => {
+  if (finished) return showSection(current);
+  completed.add(current);
+  if (current === sections.length - 1) showSummary();
+  else showSection(current + 1);
+});
+showSection(0, false);
+</script>
+</body>
+</html>
