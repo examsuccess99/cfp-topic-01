@@ -21,15 +21,22 @@ header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{
 .equation-fraction{display:inline-grid;grid-template-rows:auto auto;text-align:center;max-width:100%;line-height:1.35}
 .equation-fraction-top{border-bottom:1px solid currentColor;padding:.12em .38em}
 .equation-fraction-bottom{padding:.12em .38em}
+
+.exam-teaching{margin:1rem 0 1.5rem;padding:1rem;background:#f2f8f6;border-left:4px solid var(--teal);border-radius:.55rem}
+.exam-teaching h3{margin:0 0 .65rem}.exam-teaching p{margin:.55rem 0}
+.exam-teaching table{width:100%;table-layout:fixed;border-collapse:collapse;margin:.7rem 0 1rem;font-size:.93rem}
+.exam-teaching th,.exam-teaching td{text-align:left;vertical-align:top;overflow-wrap:anywhere;padding:.45rem;border:1px solid var(--line)}
+.exam-teaching thead th{background:#d6ede5}.exam-teaching tbody th,.exam-teaching td{background:white}
+@media(max-width:480px){.exam-teaching{padding:.6rem}.exam-teaching th,.exam-teaching td{padding:.3rem;font-size:.82rem}}
 </style>
 </head>
 <body>
 <a class="skip" href="#lesson">Skip to lesson</a>
-<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>Build a portfolio the client can hold</h1><p>Topic 08 · Investments</p></div><div class="time">45 min · Self-paced</div></div></header>
+<header><div class="wrap hero"><div><div class="brand">ExamSuccess · Canadian CFP Exam Prep</div><h1>Build a portfolio the client can hold</h1><p>Topic 08 · Investments</p></div><div class="time">About 69 min · Self-paced</div></div></header>
 <div class="wrap layout">
 <aside class="track"><strong id="progress-label">Lesson progress</strong><progress id="progress" aria-labelledby="progress-label"></progress><div id="count" aria-live="polite"></div><nav id="nav" aria-label="Lesson sections"></nav></aside>
 <main id="lesson" tabindex="-1"><div id="panel" class="panel"></div><div class="footer"><button id="back">Previous</button><button class="primary" id="next">Continue</button></div>
-<details class="sources"><summary>Learning objectives and references</summary><p>FP Canada Institute, <cite>FP-BoK Topic 08 · Investments</cite>, version 2.1.0 (November 2023).</p><ul><li>Objectives, markets and constraints (§8.1–8.3)</li><li>Return, risk and asset classes (§8.4–8.5)</li><li>Allocation, products and styles (§8.6–8.8)</li><li>Accounts, orders and leverage (§8.9–8.11)</li></ul></details>
+<details class="sources"><summary>Learning objectives and references</summary><p>FP Canada Institute, <cite>FP-BoK Topic 08 · Investments</cite>, version 2.1.0 (November 2023).</p><ul><li>Objectives, markets and constraints (§8.1–8.3)</li><li>Return, risk and asset classes (§8.4–8.5)</li><li>Allocation, products and styles (§8.6–8.8)</li><li>Accounts, orders and leverage (§8.9–8.11)</li></ul><p><strong>2027 study references</strong></p><ul><li><a href="https://www.fpcanada.ca/docs/professionalsitelibraries/exam/cfp-exam-blueprint.pdf" target="_blank" rel="noopener noreferrer">FP Canada CFP examination blueprint</a></li></ul></details>
 <noscript><p>Turn on JavaScript to work through the lesson and receive answer feedback.</p></noscript>
 </main></div>
 <script>
@@ -38,14 +45,14 @@ const sections = [
     "name": "Start here",
     "minutes": 3,
     "title": "Build a portfolio the client can hold",
-    "body": "<div class=\"case\"><p>Drew wants the best investment for every goal. A toolbox makes more sense than a trophy case: a tool earns its place by fitting the job.</p></div><h3>What you’ll practise</h3><ul><li>Objectives, markets and constraints (§8.1–8.3)</li><li>Return, risk and asset classes (§8.4–8.5)</li><li>Allocation, products and styles (§8.6–8.8)</li><li>Accounts, orders and leverage (§8.9–8.11)</li></ul><p class=\"practice\">Work through each case before opening its debrief. For a calculation, write your setup and units. For a recommendation, write your decision, why it fits and one fact that could change it. Then answer the practice question and review its feedback.</p>",
+    "body": "<div class=\"case\"><p>Drew wants the best investment for every goal. A toolbox makes more sense than a trophy case: a tool earns its place by fitting the job.</p></div><h3>What you’ll practise</h3><ul><li>Objectives, markets and constraints (§8.1–8.3)</li><li>Return, risk and asset classes (§8.4–8.5)</li><li>Allocation, products and styles (§8.6–8.8)</li><li>Accounts, orders and leverage (§8.9–8.11)</li></ul><p class=\"practice\">Work through each case before opening its debrief. For a calculation, write your setup and units. For a recommendation, write your decision, why it fits and one fact that could change it. Then answer the practice question and review its feedback.</p><p class=\"practice\"><strong>2027 CFP exam preparation.</strong> Read each teaching section, then apply the rules to the existing client case. Annual limits and worked examples identify the relevant year. Follow the exam question and official materials for your sitting when they specify figures or assumptions.</p>",
     "questions": []
   },
   {
     "name": "Objectives, markets and constraints",
-    "minutes": 9,
+    "minutes": 15,
     "title": "Objectives, markets and constraints",
-    "body": "<p class=\"practice\">FP-BoK §8.1–8.3 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew needs $40,000 for tuition in 18 months and has a separate 25-year retirement goal. Give each goal an objective, horizon and liquidity requirement.</p></div><h3>What to look for</h3><p>Primary markets issue new securities. Secondary markets trade existing ones. An investment policy sets return and risk objectives plus constraints such as time horizon, liquidity, taxes, legal and unique circumstances. Risk tolerance is willingness to accept volatility. Risk capacity is the ability to bear a loss given resources and obligations. Socially responsible approaches can screen, engage or target impacts.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>A short essential expense can have low loss capacity even when the client enjoys taking investment risk. A written investment policy should connect each constraint with asset mix and review duties. An ESG or ethical preference is a client constraint to clarify and document.</p></details>",
+    "body": "<section class=\"exam-teaching\"><h3>Investment objectives, risk and constraints</h3><p><strong>Return objective.</strong> State the required return and what it funds, using a consistent nominal or real basis. <strong>Risk tolerance</strong> measures willingness to accept uncertainty. <strong>Risk capacity</strong> measures financial ability to absorb a loss. The plan must respect both.</p><p><strong>Investment policy statement (IPS).</strong> Document the return goal and risk constraints, time horizon, liquidity, taxes, legal restrictions and unique circumstances. Set strategic ranges and rebalancing rules. Separate near-term obligations from long-term growth goals.</p><p><strong>Example.</strong> A client saving $40,000 for a down payment in 18 months has low risk capacity for that amount even if comfortable with volatility elsewhere. Match the account's liquidity and principal stability to the purchase date, then consider risk for retirement funds separately.</p></section><p class=\"practice\">FP-BoK §8.1–8.3 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew needs $40,000 for tuition in 18 months and has a separate 25-year retirement goal. Give each goal an objective, horizon and liquidity requirement.</p></div><h3>What to look for</h3><p>Primary markets issue new securities. Secondary markets trade existing ones. An investment policy sets return and risk objectives plus constraints such as time horizon, liquidity, taxes, legal and unique circumstances. Risk tolerance is willingness to accept volatility. Risk capacity is the ability to bear a loss given resources and obligations. Socially responsible approaches can screen, engage or target impacts.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>A short essential expense can have low loss capacity even when the client enjoys taking investment risk. A written investment policy should connect each constraint with asset mix and review duties. An ESG or ethical preference is a client constraint to clarify and document.</p></details>",
     "questions": [
       [
         "What should drive the tuition allocation most?",
@@ -69,9 +76,9 @@ const sections = [
   },
   {
     "name": "Return, risk and asset classes",
-    "minutes": 10,
+    "minutes": 16,
     "title": "Return, risk and asset classes",
-    "body": "<p class=\"practice\">FP-BoK §8.4–8.5 · Budget 5 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew paid $100, sold at $106 and received $2 in cash income. Compute the holding-period return, then consider what it leaves out.</p></div><h3>What to look for</h3><div class=\"equation\"><span class=\"equation-part\">Holding-period return</span> <span class=\"equation-part\">=</span> <span class=\"equation-fraction\"><span class=\"equation-fraction-top\"><span class=\"equation-group\"><span class=\"equation-part\">Ending price</span> <span class=\"equation-part\">−</span> <span class=\"equation-part\">Beginning price</span> <span class=\"equation-part\">+</span> <span class=\"equation-part\">Income</span></span></span><span class=\"equation-fraction-bottom\"><span class=\"equation-group\"><span class=\"equation-part\">Beginning price</span></span></span></span></div><p> Time-weighted return removes the influence of external cash flow timing on measured manager performance. Money-weighted return reflects that timing. Standard deviation measures total variability and beta measures market sensitivity. </p><div class=\"equation\"><span class=\"equation-part\">Expected return</span> <span class=\"equation-part\">=</span> <span class=\"equation-part\">Risk-free rate</span> <span class=\"equation-part\">+</span> <span class=\"equation-var\">β</span> <span class=\"equation-part\">×</span> <span class=\"equation-part\">Market risk premium</span></div><p> Sharpe compares excess return per unit of total risk.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Drew earned 8% before costs and taxes. Compare cash, fixed income, equities, real estate and alternatives for liquidity, risk and income. Rising yields generally reduce existing fixed-rate bond prices. Duration describes interest rate sensitivity. Common shares represent residual ownership. For valuation, dividend yield equals annual dividend divided by price and P/E equals price divided by earnings per share. Credit, concentration, currency and inflation can affect outcomes.</p></details>",
+    "body": "<section class=\"exam-teaching\"><h3>Return, risk and asset classes</h3><table><thead><tr><th scope=\"col\">Measure</th><th scope=\"col\">What it tells you</th></tr></thead><tbody><tr><th scope=\"row\">Holding-period return</th><td>Price change plus income relative to beginning value</td></tr><tr><th scope=\"row\">Arithmetic average</th><td>Average of periodic returns, useful for a single-period expectation</td></tr><tr><th scope=\"row\">Geometric average</th><td>Compound growth rate across periods</td></tr><tr><th scope=\"row\">Standard deviation</th><td>Dispersion of returns around their average</td></tr><tr><th scope=\"row\">Beta</th><td>Sensitivity to market movements in the model</td></tr><tr><th scope=\"row\">Duration</th><td>Approximate bond price sensitivity to yield changes, using modified duration for percentage price changes</td></tr></tbody></table><p><strong>Example.</strong> A fund starting at $100, ending at $106 and paying $3 returns 9%. Returns of +20% and −20% average to 0% arithmetically, but $100 compounds to $96 and the annualized return is about −2.02%.</p><p><strong>Asset classes.</strong> Cash emphasizes liquidity and stability. Bonds provide contractual cash flows with interest rate and credit risk. Equities represent ownership with uncertain distributions and prices. Real estate adds property and liquidity exposure. Compare after-tax return, costs and risk.</p></section><p class=\"practice\">FP-BoK §8.4–8.5 · Budget 5 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew paid $100, sold at $106 and received $2 in cash income. Compute the holding-period return, then consider what it leaves out.</p></div><h3>What to look for</h3><div class=\"equation\"><span class=\"equation-part\">Holding-period return</span> <span class=\"equation-part\">=</span> <span class=\"equation-fraction\"><span class=\"equation-fraction-top\"><span class=\"equation-group\"><span class=\"equation-part\">Ending price</span> <span class=\"equation-part\">−</span> <span class=\"equation-part\">Beginning price</span> <span class=\"equation-part\">+</span> <span class=\"equation-part\">Income</span></span></span><span class=\"equation-fraction-bottom\"><span class=\"equation-group\"><span class=\"equation-part\">Beginning price</span></span></span></span></div><p> Time-weighted return removes the influence of external cash flow timing on measured manager performance. Money-weighted return reflects that timing. Standard deviation measures total variability and beta measures market sensitivity. </p><div class=\"equation\"><span class=\"equation-part\">Expected return</span> <span class=\"equation-part\">=</span> <span class=\"equation-part\">Risk-free rate</span> <span class=\"equation-part\">+</span> <span class=\"equation-var\">β</span> <span class=\"equation-part\">×</span> <span class=\"equation-part\">Market risk premium</span></div><p> Sharpe compares excess return per unit of total risk.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Drew earned 8% before costs and taxes. Compare cash, fixed income, equities, real estate and alternatives for liquidity, risk and income. Rising yields generally reduce existing fixed-rate bond prices. Duration describes interest rate sensitivity. Common shares represent residual ownership. For valuation, dividend yield equals annual dividend divided by price and P/E equals price divided by earnings per share. Credit, concentration, currency and inflation can affect outcomes.</p></details>",
     "questions": [
       [
         "With a 3% risk-free rate, 5% market premium and beta of 1.2, what is the CAPM expected return?",
@@ -90,14 +97,32 @@ const sections = [
             "That is the beta-adjusted premium alone."
           ]
         ]
+      ],
+      [
+        "An investment starts at $100, ends at $106 and pays $3 of income. What is its holding-period return?",
+        1,
+        [
+          [
+            "6%",
+            "This captures price appreciation only."
+          ],
+          [
+            "9%",
+            "Add the $6 price increase and $3 income then divide by $100."
+          ],
+          [
+            "3%",
+            "This captures income only."
+          ]
+        ]
       ]
     ]
   },
   {
     "name": "Allocation, products and styles",
-    "minutes": 9,
+    "minutes": 15,
     "title": "Allocation, products and styles",
-    "body": "<p class=\"practice\">FP-BoK §8.6–8.8 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew’s $100,000 portfolio targets 60% equities and 40% bonds. It drifted to 67/33. How would you restore target weights before costs and taxes?</p></div><h3>What to look for</h3><p>Strategic allocation sets long-run targets. Tactical allocation makes deliberate temporary deviations. Diversification depends on correlations and exposure, including through overlapping funds. Compare passive tracking with active approaches, and growth, value and other styles. ESG can inform analysis, screening, stewardship and portfolio construction.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Sell $7,000 of equities and buy $7,000 of bonds, or direct new cash where appropriate. Compare structures by cost, liquidity, trading, guarantees, tax and suitability. Mutual and pooled funds typically transact at calculated NAV under their terms. ETFs trade intraday and market price can differ from NAV. Segregated contracts can offer conditional guarantees. Investment trusts, annuities, hedge funds, labour-sponsored funds and limited partnerships carry distinct restrictions and risks.</p></details>",
+    "body": "<section class=\"exam-teaching\"><h3>Allocation, products and styles</h3><p><strong>Strategic allocation.</strong> Long-term target weights reflect goals and constraints. <strong>Tactical allocation.</strong> Temporary deviations seek to exploit an outlook. <strong>Rebalancing.</strong> Restore target risk using trades or cash flows. Consider transaction costs and taxes.</p><p><strong>Portfolio expected return.</strong> Multiply each weight by its expected return and add the results. A 60% equity allocation earning an expected 7% and a 40% bond allocation earning 3% has a weighted expected return of 5.4%. Portfolio volatility also depends on how assets move together.</p><p><strong>Product structures.</strong> Compare funds by underlying holdings, strategy, liquidity, fees and tax effects. A mutual fund typically transacts at calculated NAV. An ETF trades during the day and can trade above or below NAV. Index investing seeks benchmark exposure. Active management seeks a stated objective through security selection or allocation.</p><p><strong>Diversification.</strong> Reduce exposure to any single security, sector or issuer. Market-wide risk remains. A 60/40 portfolio that drifts to 70/30 may require moving 10% of the portfolio from equities to bonds, or directing new cash to bonds.</p></section><p class=\"practice\">FP-BoK §8.6–8.8 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew’s $100,000 portfolio targets 60% equities and 40% bonds. It drifted to 67/33. How would you restore target weights before costs and taxes?</p></div><h3>What to look for</h3><p>Strategic allocation sets long-run targets. Tactical allocation makes deliberate temporary deviations. Diversification depends on correlations and exposure, including through overlapping funds. Compare passive tracking with active approaches, and growth, value and other styles. ESG can inform analysis, screening, stewardship and portfolio construction.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>Sell $7,000 of equities and buy $7,000 of bonds, or direct new cash where appropriate. Compare structures by cost, liquidity, trading, guarantees, tax and suitability. Mutual and pooled funds typically transact at calculated NAV under their terms. ETFs trade intraday and market price can differ from NAV. Segregated contracts can offer conditional guarantees. Investment trusts, annuities, hedge funds, labour-sponsored funds and limited partnerships carry distinct restrictions and risks.</p></details>",
     "questions": [
       [
         "Which trade restores the 60/40 target?",
@@ -116,14 +141,32 @@ const sections = [
             "The required adjustment is only $7,000."
           ]
         ]
+      ],
+      [
+        "Equities are expected to return 7% and bonds 3%. What is the expected return of a 60% equity and 40% bond portfolio?",
+        2,
+        [
+          [
+            "5.0%",
+            "This assumes equal asset weights."
+          ],
+          [
+            "10.0%",
+            "This adds the returns without applying weights."
+          ],
+          [
+            "5.4%",
+            "0.60 times 7% plus 0.40 times 3% equals 5.4%."
+          ]
+        ]
       ]
     ]
   },
   {
     "name": "Accounts, orders and leverage",
-    "minutes": 9,
+    "minutes": 15,
     "title": "Accounts, orders and leverage",
-    "body": "<p class=\"practice\">FP-BoK §8.9–8.11 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew wants to buy promptly, then considers borrowing to increase the position. Distinguish execution risk from borrowing risk.</p></div><h3>What to look for</h3><p>Registered and non-registered accounts differ in tax treatment and restrictions. Account structure is separate from the asset it holds. A market order prioritizes execution, while a limit order controls the worst acceptable price and can remain unfilled. A stop order activates under specified conditions and can execute at a different price after a gap. Margin and short sales can magnify losses and may force trading.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>If Drew invests $10,000 cash and $10,000 borrowed, a 20% portfolio decline leaves $16,000 of assets and $10,000 debt. Equity is $6,000, down 40%, before interest and costs. Compare borrowing cost, margin-call risk, liquidity and capacity before using leverage.</p></details>",
+    "body": "<section class=\"exam-teaching\"><h3>Accounts, orders and leverage</h3><table><thead><tr><th scope=\"col\">Account or order</th><th scope=\"col\">Key consideration</th></tr></thead><tbody><tr><th scope=\"row\">Non-registered account</th><td>Income and realized gains may be taxable. Track adjusted cost base and transactions</td></tr><tr><th scope=\"row\">TFSA</th><td>Eligible growth and withdrawals generally tax-free in Canada</td></tr><tr><th scope=\"row\">RRSP/RRIF</th><td>Registered deferral. Withdrawals generally taxable</td></tr><tr><th scope=\"row\">Cash account</th><td>Purchases generally paid with available funds</td></tr><tr><th scope=\"row\">Margin account</th><td>Borrowing increases exposure, magnifies gains and losses and can trigger a margin call</td></tr><tr><th scope=\"row\">Market order</th><td>Prioritizes execution. Final price can vary</td></tr><tr><th scope=\"row\">Limit order</th><td>Sets maximum buy or minimum sell price. Execution is uncertain</td></tr></tbody></table><p><strong>Leverage example.</strong> Invest $10,000 using $5,000 of your own funds and $5,000 borrowed. A 20% decline leaves $8,000 of assets and $3,000 of equity after debt, a 40% equity loss before interest and costs.</p></section><p class=\"practice\">FP-BoK §8.9–8.11 · Budget 4 minutes for the case, 3 for the debrief and 2 for the check.</p><div class=\"case\"><h3>Client case</h3><p>Drew wants to buy promptly, then considers borrowing to increase the position. Distinguish execution risk from borrowing risk.</p></div><h3>What to look for</h3><p>Registered and non-registered accounts differ in tax treatment and restrictions. Account structure is separate from the asset it holds. A market order prioritizes execution, while a limit order controls the worst acceptable price and can remain unfilled. A stop order activates under specified conditions and can execute at a different price after a gap. Margin and short sales can magnify losses and may force trading.</p><p>Before opening the debrief, write down your reasoning. Change one key fact in the scenario and explain whether your decision or calculation would change.</p><details><summary>Open the case debrief</summary><p>If Drew invests $10,000 cash and $10,000 borrowed, a 20% portfolio decline leaves $16,000 of assets and $10,000 debt. Equity is $6,000, down 40%, before interest and costs. Compare borrowing cost, margin-call risk, liquidity and capacity before using leverage.</p></details>",
     "questions": [
       [
         "Which order caps the purchase price at $40?",
