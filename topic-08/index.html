@@ -28,6 +28,9 @@ header{background:#123a3c;color:white;padding:clamp(1.4rem,4vw,3rem) 1rem}.wrap{
 .exam-teaching th,.exam-teaching td{text-align:left;vertical-align:top;overflow-wrap:anywhere;padding:.45rem;border:1px solid var(--line)}
 .exam-teaching thead th{background:#d6ede5}.exam-teaching tbody th,.exam-teaching td{background:white}
 @media(max-width:480px){.exam-teaching{padding:.6rem}.exam-teaching th,.exam-teaching td{padding:.3rem;font-size:.82rem}}
+.equation{flex-wrap:nowrap;white-space:nowrap}
+.equation>*{flex-shrink:0}
+.equation .equation-fraction{max-width:none}
 </style>
 </head>
 <body>
@@ -309,6 +312,19 @@ const workedExamples = [
   ]
 ];
 
+function fitEquations(root = panel) {
+  root.querySelectorAll(".equation").forEach(equation => {
+    if (!equation.clientWidth) return;
+    equation.style.removeProperty("font-size");
+    const available = equation.clientWidth;
+    const required = equation.scrollWidth;
+    if (required > available) {
+      const fontSize = parseFloat(getComputedStyle(equation).fontSize);
+      equation.style.fontSize = fontSize * (available - 1) / required + "px";
+    }
+  });
+}
+
 function makeQuestion(question, questionIndex, sectionIndex) {
   const [prompt, correct, options] = question;
   const fieldset = document.createElement("fieldset");
@@ -365,6 +381,7 @@ function makeQuestion(question, questionIndex, sectionIndex) {
       ? (optionIndex === correct ? "Correct. " : "Incorrect. ") + "See the answer explanation below."
       : (optionIndex === correct ? "Correct. " : "Incorrect. ") + options[optionIndex][1];
     explanation.hidden = !isPractice;
+    fitEquations(explanation);
   }
   fieldset.append(legend, choices, feedback);
   if (isPractice) fieldset.append(explanation);
@@ -389,6 +406,7 @@ function showSection(index, moveFocus = true) {
   back.disabled = current === 0;
   next.textContent = current === sections.length - 1 ? "View summary" : "Complete and continue";
   updateProgress();
+  fitEquations();
   if (moveFocus) panel.querySelector("h2").focus();
 }
 
@@ -419,6 +437,10 @@ next.addEventListener("click", () => {
   if (current === sections.length - 1) showSummary();
   else showSection(current + 1);
 });
+panel.addEventListener("toggle", event => {
+  if (event.target.open) fitEquations(event.target);
+}, true);
+window.addEventListener("resize", () => fitEquations());
 showSection(0, false);
 </script>
 </body>
